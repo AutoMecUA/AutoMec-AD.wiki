@@ -92,7 +92,7 @@ To drive the car the laptop + smartphone need to be connected to the same wifi n
 
 Useful commands roscore roscore is a collection of nodes and programs that are pre-requisites of a ROS-based system. You must have a roscore running in order for ROS nodes to communicate. It is launched using the roscore command.
 
-`python3 AndroidConversor.py runs the program that converts the data from the smartphone to the laptop
+python3 AndroidConversor.py runs the program that converts the data from the smartphone to the laptop
 
 python3 camera2topic.py runs the program that handles the data the camera is getting
 
@@ -108,7 +108,7 @@ roslaunch cnn physical_write.launch
 
 roslaunch cnn physical_training.launch
 
-roslaunch cnn physical_driving.launch`
+roslaunch cnn physical_driving.launch
 
 
 
