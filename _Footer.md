@@ -2,22 +2,6 @@ Users guide to real car
 
 
 
-Requirements ( outside the material already in Automec’s inventory)
-
--Laptop 
--Laptop charger
--Smartphone with ROS-Mobile installed
--Smartphone charger
-
-
-Note1: before starting the work with the car it is necessary to check if the 
-batteries are charged either by using the checking device or plugin in the car and turning on the ESC to check the color pattern ( if it is blinking slow and red it’s the low voltage detection)
-
-Note2: the text editor usually used is * gedit * 
-
-Note3: the terminal usually used is * terminator * 
-
-Accessing EDURAM ( on ubuntu ) 
 
 
 
