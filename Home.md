@@ -24,7 +24,7 @@ Note3: the terminal usually used is * terminator *
  
 # Accessing EDURAM ( on ubuntu ) 
  
-![https://github.com/DanielCoelho112/AutoMec-AD/blob/joy2/users_guide_md/Net.png]
+![net](https://github.com/DanielCoelho112/AutoMec-AD/blob/joy2/users_guide_md/Net.png)
  
 # ROScheatsheet
 ![.](./ROS1.png)
