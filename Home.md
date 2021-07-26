@@ -18,7 +18,7 @@ batteries are charged, with one of 3 ways.
  
 3.Pluging in to the car, turning the ESC ON and checking the lights( if it is blinking slow red then it needs to charge)
  
-Note2: the text editor usually used is * gedit * 
+Note2: the text editor usually used is *gedit* 
  
 Note3: the terminal usually used is * terminator * 
  
