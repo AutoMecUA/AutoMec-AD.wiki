@@ -20,7 +20,7 @@ batteries are charged, with one of 3 ways.
  
 Note2: the text editor usually used is *gedit* 
  
-Note3: the terminal usually used is * terminator * 
+Note3: the terminal usually used is *terminator* 
  
 # Accessing EDURAM ( on ubuntu ) 
  
