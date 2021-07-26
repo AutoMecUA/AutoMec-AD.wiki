@@ -27,7 +27,7 @@ Note3: the terminal usually used is * terminator *
 ![net](https://github.com/DanielCoelho112/AutoMec-AD/blob/joy2/users_guide_md/Net.png)
  
 # ROScheatsheet
-![.](./ROS1.png)
+![ROS1](https://github.com/DanielCoelho112/AutoMec-AD/blob/joy2/users_guide_md/ROS1.png)
  
 # Setting up the manual driving
  
