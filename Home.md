@@ -1,1 +1,1 @@
-The guide here has gone to "User Guide to Real Car" wiki page.
+The guide here was moved to "User Guide to Real Car" wiki page.
