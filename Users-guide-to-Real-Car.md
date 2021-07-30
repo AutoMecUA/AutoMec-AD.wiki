@@ -63,7 +63,7 @@ This shows the twist messages the master (laptop) is receiving.
 
 ## Changing the car batteries
 
-(PT)
+**PT** <br>
 Para começar é importante ter em atenção que o carregador usado, o Charger APC-1, já tem na sua 
 memória o programa específico para carregar as Absima GreenHorn 5000mAh de 7.4V (deve ser só ligar o 
 carregador à corrente e à bateria, iniciar o processo de carga e imediatamente começa a carregar), é 
@@ -86,4 +86,95 @@ and STOP e mais e menos para gravar e passar para o próximo parâmetro e aument
 os valores de cada parâmetro. As baterias devem ser carregadas no BALANCE MODE para 
 garantir que as células têm a mesma tensão; 
 6. Finalmente, basta carregar no botão START durante 2 segundos e é iniciado o processo de 
-carga. 
+carga.
+
+[TODO images here]
+
+
+## Manually Driving the car
+
+**Note:** before testing the car on the ground it is good practice to set it up on top of 2 chairs above the
+ground to check if everything is ok.
+
+In this guide it is assumed that the driving is “ real “ ( with the camera connected and with the intent
+do train the model to do autonomous driving, therefor all the necessary steps all listed).
+
+### Turning the car ON
+
+#### Step 1: **Turn on the ESC** before connecting the arduino to its power supply (laptop).
+
+#### Step 2: **Connecting the arduino to the laptop (blue USB cable).
+
+#### Step 3: **Connecting the camera** to the laptop
+
+Note: If the camera doesn't work it's necessary to change the code from camera2topic.py
+
+#### Step 4: **Setting up ROS**
+  * `roscore`
+  * `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
+  * `rosrun core AndroidConversor.py`
+  * `rosrun robot_core camera2topic.py `
+
+  * Extras
+    * `rqt` (on ubuntu this window could be put to "always on top")
+    * `rostopic echo android_input`
+
+#### Step 5: Driving the circuit
+
+Some notes about the driving:
+* It takes some practice so the driver must get used to the car before going for a “real drive” ( with 
+the intent to acquire data).
+* Minimizing visual noise is key: the objective is to have a controlled and constant enviroment (for now).
+* Driving in a strait line or circle, in other words with the same constant cornering radius, is pointless
+because the model sees different images always associated with the same steering input. No matter 
+if the car goes off the track it stays with the same steering angle.
+
+
+## rqt_graph
+
+rqt_graph is a very useful ROS tool that helps visualise what nodes and topics are active in the 
+current ROS computational graph.
+This is the graph after setting up ROS with the aforementioned commands.
+
+[TODO rqt_graph image]
+
+## Data Acquisition
+After the driver is comfortable handling the car, the next step is to acquire the data to train the model. <br>
+
+Running `roslaunch cnn physical_write.launch` will start the recording process.
+
+### Notes
+When running a **physical_write.launch** it takes some time to start getting “usefull“ data: data with
+a velocity command and a steering command, different from 0. <br>
+_The lines in the CSV file with only “0’s” **must be deleted** otherwise it has a very significant effect on the model._ <br>
+Before starting the recording it is necessary to check the stability of the camera: if the wood 
+structure is fixed well in place. If it isn’t then a wrench ( “chave inglesa”) is used to tight the bolts 
+and nuts.<br>
+When uploading the dataset to Automec’s Teams the folder must be zipped, otherwise the upload is
+too slow.
+
+
+## Training the model
+
+Before training the model it's necessary to check if the csv file is clean: lines with only 0s should be deleted.
+
+To train the model:
+
+1. roslaunch cnn physical_training.launch
+[Steering angle distribution images (w/ and w/o trim)]
+
+Expected results look something like these above images.
+
+2. Closing these 2 tabs will start the training
+
+To experiment a possible better way to divide the data, we could separate in different set’s and train 
+the model in “ chunks” instead of doing it all at once.
+
+## Autonomous Driving
+
+After the model is trained, the next step is to validate the results with real autonomous driving, 
+running `roslaunch cnn physical_driving.launch`.
+
+**Note:** To stop the car, not only is necessary to **stop the process previously started, but also clicking the 
+reset button on the arduino.** This usually involves 2 people: One holds the car  above the ground 
+and the other closes the process and resets the arduino.
