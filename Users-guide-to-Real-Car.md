@@ -1,4 +1,9 @@
 **NOTE**: This guide is undergoing completion and adjustments. Any sort of errors are expected.
+<br>
+-> TODO: adjust image sizes whenever possible
+
+
+![Car image](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/car.jpeg)
 
  
 ## Hardware Requirements ( outside the material already in Automec’s inventory)
@@ -42,13 +47,18 @@ Now that the PC and Smartphone are one the same network they can communicate usi
 To set up ROS-Mobile:
 
   1. Copy the parts not crossed out of the ip configurations from the following screenshot:
-[Ros ip configs image]
+![ROS Mobile ip configurations](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/master_config.jpg)
 
   2. In your laptop's terminal, type `hostname -I`. Write the output (your laptop's private ip) in the master url's textbox.
 
   3. Input your phone's private ip (the one where the ROS-Mobile app is running on). If you don't know how to get it, go to (Get_Private_Ip_Link)[https://www.makeuseof.com/tag/find-ip-address-mobile-smartphone/] or search the web for other similar articles.
 
-  4. Set up widgets: TODO -> Write the widgets configuration instructions
+  4. Set up widgets: 
+![Widget configuration for velocity input](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_vel.jpeg)
+![Widget configuration for steering input](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_dir.jpeg)
+
+In the end, the viz should look something like this:
+![Viz Layout Example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/viz_example.jpg)
 
 #### Step 3
 Check if the connection is working and the PC is getting the steering/velocity values.
@@ -88,7 +98,11 @@ garantir que as células têm a mesma tensão;
 6. Finalmente, basta carregar no botão START durante 2 segundos e é iniciado o processo de 
 carga.
 
-[TODO images here]
+![Exterior description of battery layout](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_exterior.png)
+![Photo of battery cables mapping - 1](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables1.jpg)
+![Photo of battery cables mapping - 2](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables2.jpg)
+![Example of battery values of the electric current](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_current_values.png)
+![Battery 2s](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_2s.jpg)
 
 
 ## Manually Driving the car
@@ -135,8 +149,20 @@ if the car goes off the track it stays with the same steering angle.
 rqt_graph is a very useful ROS tool that helps visualise what nodes and topics are active in the 
 current ROS computational graph.
 This is the graph after setting up ROS with the aforementioned commands.
+<br>
+**Warning!** Where, in the graph, is shown /android_Input{2,3}, it should be /android_input_{vel,dir}.
+![rqt_graph example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/rqt_graph.png)
 
-[TODO rqt_graph image]
+## Debugging
+
+To better understand what is going on it is necessary to check all 4 topics related to the car control.
+Open 4 windows on terminator and run, on each one, each of the following commands (one command for each window):
+* `rostopic echo android_input_vel`
+* `rostopic echo android_input_dir`
+* `rostopic echo pub_vel`
+* `rostopic echo pub_dir`
+
+![Debug layout](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/debug_menu.png)
 
 ## Data Acquisition
 After the driver is comfortable handling the car, the next step is to acquire the data to train the model. <br>
@@ -152,6 +178,8 @@ structure is fixed well in place. If it isn’t then a wrench ( “chave inglesa
 and nuts.<br>
 When uploading the dataset to Automec’s Teams the folder must be zipped, otherwise the upload is
 too slow.
+![Driving log csv example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png)
+![Road Images folder](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/road_images_folder.png)
 
 
 ## Training the model
@@ -161,14 +189,15 @@ Before training the model it's necessary to check if the csv file is clean: line
 To train the model:
 
 1. roslaunch cnn physical_training.launch
-[Steering angle distribution images (w/ and w/o trim)]
+<br>
+![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
 
-Expected results look something like these above images.
+Expected results look something like this image above.
 
-2. Closing these 2 tabs will start the training
+2. Closing these 2 tabs will start the training.
 
 To experiment a possible better way to divide the data, we could separate in different set’s and train 
-the model in “ chunks” instead of doing it all at once.
+the model in “chunks” instead of doing it all at once.
 
 ## Autonomous Driving
 
