@@ -173,11 +173,13 @@ Running `roslaunch cnn physical_write.launch` will start the recording process.
 When running a **physical_write.launch** it takes some time to start getting “usefull“ data: data with
 a velocity command and a steering command, different from 0. <br>
 _The lines in the CSV file with only “0’s” **must be deleted** otherwise it has a very significant effect on the model._ <br>
+After editing the file in order for it to be saved the file must be closed. This is important to remember when joining diferent
+sessions of training in the same csv file.
 Before starting the recording it is necessary to check the stability of the camera: if the wood 
 structure is fixed well in place. If it isn’t then a wrench ( “chave inglesa”) is used to tight the bolts 
 and nuts.<br>
 When uploading the dataset to Automec’s Teams the folder must be zipped, otherwise the upload is
-too slow.
+too slow. 
 It is good practice to indicate the conditions of the room/car when the data was acquired.
 ![Driving log csv example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png)
 ![Road Images folder](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/road_images_folder.png)
