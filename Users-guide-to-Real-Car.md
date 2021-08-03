@@ -157,8 +157,8 @@ This is the graph after setting up ROS with the aforementioned commands.
 
 To better understand what is going on it is necessary to check all 4 topics related to the car control.
 Open 4 windows on terminator and run, on each one, each of the following commands (one command for each window):
-* `rostopic echo android_input_vel`  -ROS twist messages 
-* `rostopic echo android_input_dir`  -ROS twist messages
+* `rostopic echo android_input_vel`  -twist messages 
+* `rostopic echo android_input_dir`  -twist messages
 * `rostopic echo pub_vel`            -integer values
 * `rostopic echo pub_dir`            -integer values
 
