@@ -123,8 +123,8 @@ do train the model to do autonomous driving, therefor all the necessary steps al
 
 Note: If the camera doesn't work it's necessary to change the code from camera2topic.py
  to the correct value of the camera port 
-line 7 :  cap = cv2.VideoCapture(2)
-Trial and error from value of 0to 5until it works
+line 7 :  cap = cv2.VideoCapture(**2**)
+Trial and error from value of **0** to **5** until it works
 
 #### Step 4: **Setting up ROS**
   * `roscore`
