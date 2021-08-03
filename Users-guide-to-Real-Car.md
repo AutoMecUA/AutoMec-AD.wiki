@@ -68,7 +68,7 @@ This shows the twist messages, direction, the master (laptop) is receiving.
 
 **Notes:**
 * If the goal is to test the car with constant linear velocity then it's necessary to check if the ROS-Mobile is sending values that make sense, for example, using only 1 joystick is not enough to make the linear velocity ( Y-axis) constant, **so 2 joysticks are needed**.
-* You should not change sessions in the same work session.
+* You should not change phones in the same work session.
 
 
 ## Changing the car batteries
