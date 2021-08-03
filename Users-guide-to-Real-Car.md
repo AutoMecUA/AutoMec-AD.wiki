@@ -130,8 +130,8 @@ Note: If the camera doesn't work it's necessary to change the code from camera2t
   * `rosrun robot_core camera2topic.py `
 
   * Extras
-    * `rqt` (on ubuntu this window could be put to "always on top")
-    * `rostopic echo android_input`
+    * `rqt` running 'rqt' enables the driver to see what the camera sees and is very usefull to aid in the driving
+    
 
 #### Step 5: Driving the circuit
 
@@ -157,10 +157,10 @@ This is the graph after setting up ROS with the aforementioned commands.
 
 To better understand what is going on it is necessary to check all 4 topics related to the car control.
 Open 4 windows on terminator and run, on each one, each of the following commands (one command for each window):
-* `rostopic echo android_input_vel`
-* `rostopic echo android_input_dir`
-* `rostopic echo pub_vel`
-* `rostopic echo pub_dir`
+* `rostopic echo android_input_vel`  -ROS twist messages 
+* `rostopic echo android_input_dir`  -ROS twist messages
+* `rostopic echo pub_vel`            -integer values
+* `rostopic echo pub_dir`            -integer values
 
 ![Debug layout](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/debug_menu.png)
 
