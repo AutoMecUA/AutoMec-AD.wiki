@@ -178,6 +178,7 @@ structure is fixed well in place. If it isn’t then a wrench ( “chave inglesa
 and nuts.<br>
 When uploading the dataset to Automec’s Teams the folder must be zipped, otherwise the upload is
 too slow.
+It is good practice to indicate the conditions of the room/car when the data was acquired.
 ![Driving log csv example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png)
 ![Road Images folder](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/road_images_folder.png)
 
