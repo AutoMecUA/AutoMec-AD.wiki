@@ -63,8 +63,8 @@ In the end, the viz should look something like this:
 #### Step 3
 Check if the connection is working and the PC is getting the steering/velocity values.
 After running roscore [Explain the roscore complete command?], run:
-  `rostopic echo android_input`
-This shows the twist messages the master (laptop) is receiving.
+  `rostopic echo android_input_dir`
+This shows the twist messages, direction, the master (laptop) is receiving.
 
 **Notes:**
 * If the goal is to test the car with constant linear velocity then it's necessary to check if the ROS-Mobile is sending values that make sense, for example, using only 1 joystick is not enough to make the linear velocity ( Y-axis) constant, **so 2 joysticks are needed**.
