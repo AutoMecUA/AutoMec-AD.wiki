@@ -194,8 +194,17 @@ When uploading the dataset to Automec’s Teams the folder must be zipped, other
 too slow. 
 It is good practice to indicate the conditions of the room/car when the data was acquired.
 
+The 3 columns in the csv file :
+1. Name of image 
+2. Steering angle ( from the twist messages ) 
+3. Velocity ( from the twist messages )
+
+
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png" alt="Driving log csv example" width="400"/>
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/road_images_folder.png" alt="Road Images folder" width="400"/>
+
+One way to select a big number of lines, to delete for example, is to manually insert the number of the lines in the upper left corner in green.
+<image src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/sheets_selection.png" alt="Sheets selection"/>
 
 
 ## Training the model
