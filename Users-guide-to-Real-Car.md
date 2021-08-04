@@ -204,7 +204,8 @@ The 3 columns in the csv file :
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/road_images_folder.png" alt="Road Images folder" width="400"/>
 
 One way to select a big number of lines, to delete for example, is to manually insert the number of the lines in the upper left corner in green.
-<image src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/sheets_selection.png" alt="Sheets selection"/>
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/sheets_selection.png" alt="Sheets selection" width="450"/>
 
 
 ## Training the model
