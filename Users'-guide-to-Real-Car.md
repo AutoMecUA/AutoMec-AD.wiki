@@ -205,7 +205,7 @@ Open 4 windows on terminator and run, on each one, each of the following command
 ## Data Acquisition
 After the driver is comfortable handling the car, the next step is to acquire the data to train the model. <br>
 
-Running `roslaunch cnn physical_write.launch` will start the recording process.
+Running `roslaunch cnn write.launch` will start the recording process.
 
 ### Notes
 When running a **physical_write.launch** it takes some time to start getting “usefull“ data: data with
