@@ -1,20 +1,21 @@
 **NOTE**: This guide is undergoing completion and adjustments. Any sort of errors are expected.
 
 # Table of Contents
-1. [Hardware Requirements](#hardware-requirements)
-2. [Accessing EDUROAM](#accessing-eduroam)
-3. [ROS cheatsheet](#ros-cheatsheet)
-4. [Setting up the manual driving](#setting-up-the-manual-driving)
-5. [Changing the car batteries](#changing-the-car-batteries)
-6. [Manually Driving the car](#manually-driving-the-car)
-7. [rqt_graph](#rqt_graph)
-8. [Debugging](#debugging)
-9. [Data Acquisition](#data-acquisition)
-10. [Training the model](#training-the-model)
-11. [Autonomous Driving](#autonomous-driving)
+1. [Image of the car](#image-of-the-car)
+2. [Hardware Requirements](#hardware-requirements)
+3. [Accessing EDUROAM](#accessing-eduroam)
+4. [ROS cheatsheet](#ros-cheatsheet)
+5. [Setting up the manual driving](#setting-up-the-manual-driving)
+6. [Changing the car batteries](#changing-the-car-batteries)
+7. [Manually Driving the car](#manually-driving-the-car)
+8. [rqt_graph](#rqt_graph)
+9. [Debugging](#debugging)
+10. [Data Acquisition](#data-acquisition)
+11. [Training the model](#training-the-model)
+12. [Autonomous Driving](#autonomous-driving)
 
 ***
-
+## Image of the car
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/car.jpeg" alt="Car image" width="500"/>
 
  
