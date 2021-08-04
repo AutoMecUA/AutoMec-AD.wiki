@@ -110,6 +110,13 @@ carga.
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_2s.jpg" alt="Battery 2s" width="250"/>
 
+Notes:
+There are 3 modes to charge the batteries: BALANCE, CHARGE and STORAGE.
+During a work session when it is known that a battery is going to be used in the short term the
+recommended mode is **CHARGE**: this charges the battery faster.
+After the work session when the batteries are going to be stored for a long period of time the
+recommended mode is **STORAGE**.
+
 
 ## Manually Driving the car
 
@@ -195,9 +202,9 @@ too slow.
 It is good practice to indicate the conditions of the room/car when the data was acquired.
 
 The 3 columns in the csv file :
-1. Name of image 
-2. Steering angle ( from the twist messages ) 
-3. Velocity ( from the twist messages )
+-A Name of image 
+-B Steering angle ( from the twist messages ) 
+-C Velocity ( from the twist messages )
 
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png" alt="Driving log csv example" width="400"/>
