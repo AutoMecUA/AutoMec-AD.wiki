@@ -106,7 +106,7 @@ carga.
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables2.jpg" alt="Photo of battery cables mapping - 2" width="250"/>
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_current_values.png" alt="Example of battery values of the electric current" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_current_values.png" alt="Example of battery values of the electric current" width="450"/>
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_2s.jpg" alt="Battery 2s" width="250"/>
 
