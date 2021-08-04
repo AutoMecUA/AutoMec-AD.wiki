@@ -2,11 +2,11 @@
 <br>
 -> TODO: adjust image sizes whenever possible
 
-
-![Car image](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/car.jpeg)
+<!-- TODO: rotate source image -->
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/car.jpeg" alt="Car image" width="200"/>
 
  
-## Hardware Requirements ( outside the material already in Automec’s inventory)
+## Hardware Requirements (outside the material already in Automec’s inventory)
  
 1. Laptop (Linux)
  
@@ -30,13 +30,13 @@ Note3: the terminal usually used is *terminator*
  
 ## Accessing EDUROAM ( on ubuntu ) 
  
-![net](https://github.com/DanielCoelho112/AutoMec-AD/blob/joy2/users_guide_md/Net.png)
+<img src="https://github.com/DanielCoelho112/AutoMec-AD/blob/dev/images/EDURAM1.png" alt="net" width="400"/>
 
 ## ROS cheatsheet
 ![ROS1](https://github.com/DanielCoelho112/AutoMec-AD/blob/joy2/users_guide_md/ROS1.png)
- 
+
 ## Setting up the manual driving
- 
+
 ### Laptop-smartphone communication (Using ROS-Mobile)
  
 #### Step 1
@@ -47,18 +47,22 @@ Now that the PC and Smartphone are one the same network they can communicate usi
 To set up ROS-Mobile:
 
   1. Copy the parts not crossed out of the ip configurations from the following screenshot:
-![ROS Mobile ip configurations](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/master_config.jpg)
 
-  2. In your laptop's terminal, type `hostname -I`. Write the output (your laptop's private ip) in the master url's textbox.
+<img src="https://github.com/DanielCoelho112/AutoMec-AD/blob/dev/images/master_config.jpg" alt="ROS Mobile ip configurations" width="250"/>
+
+  2. In your laptop's terminal, type `hostname -I`. Write the output (it's your laptop's local ip) in the master url's textbox.
 
   3. Input your phone's private ip (the one where the ROS-Mobile app is running on). If you don't know how to get it, go to (Get_Private_Ip_Link)[https://www.makeuseof.com/tag/find-ip-address-mobile-smartphone/] or search the web for other similar articles.
 
   4. Set up widgets: 
-![Widget configuration for velocity input](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_vel.jpeg)
-![Widget configuration for steering input](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_dir.jpeg)
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_vel.jpeg" alt="Widget configuration for velocity input" width="250"/>
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_dir.jpeg" alt="Widget configuration for steering input" width="250"/>
 
 In the end, the viz should look something like this:
-![Viz Layout Example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/viz_example.jpg)
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/viz_example.jpg" alt="Viz Layout Example" width="250"/>
 
 #### Step 3
 Check if the connection is working and the PC is getting the steering/velocity values.
@@ -98,11 +102,15 @@ garantir que as células têm a mesma tensão;
 6. Finalmente, basta carregar no botão START durante 2 segundos e é iniciado o processo de 
 carga.
 
-![Exterior description of battery layout](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_exterior.png)
-![Photo of battery cables mapping - 1](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables1.jpg)
-![Photo of battery cables mapping - 2](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables2.jpg)
-![Example of battery values of the electric current](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_current_values.png)
-![Battery 2s](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_2s.jpg)
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_exterior.png" alt="Exterior description of battery layout" />
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables1.jpg" alt="Photo of battery cables mapping - 1" width="250"/>
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables2.jpg" alt="Photo of battery cables mapping - 2" width="250"/>
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_current_values.png" alt="Example of battery values of the electric current" width="250"/>
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_2s.jpg" alt="Battery 2s" width="250"/>
 
 
 ## Manually Driving the car
@@ -123,8 +131,11 @@ do train the model to do autonomous driving, therefor all the necessary steps al
 
 Note: If the camera doesn't work it's necessary to change the code from camera2topic.py
  to the correct value of the camera port 
-line 7 :  cap = cv2.VideoCapture(**2**)
+line 7* :  cap = cv2.VideoCapture(**2**)
 Trial and error from value of **0** to **5** until it works
+
+*The referred content might not be in line 7. For finding where it is using bash, enter:
+ `grep -n "VideoCapture" camera2topic.py`, which works as a wordfind for file camera2topic.py for term VideoCapture.
 
 #### Step 4: **Setting up ROS**
   * `roscore`
@@ -184,8 +195,9 @@ and nuts.<br>
 When uploading the dataset to Automec’s Teams the folder must be zipped, otherwise the upload is
 too slow. 
 It is good practice to indicate the conditions of the room/car when the data was acquired.
-![Driving log csv example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png)
-![Road Images folder](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/road_images_folder.png)
+
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png" alt="Driving log csv example" width="400"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/road_images_folder.png" alt="Road Images folder" width="400"/>
 
 
 ## Training the model
@@ -195,7 +207,7 @@ Before training the model it's necessary to check if the csv file is clean: line
 To train the model:
 
 1. roslaunch cnn physical_training.launch
-<br>
+
 ![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
 
 Expected results look something like this image above.
