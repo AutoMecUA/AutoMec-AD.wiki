@@ -164,8 +164,8 @@ Trial and error from value of **0** to **5** until it works
 #### Step 4: **Setting up ROS**
   * `roscore`
   * `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
-  * `rosrun robot_driving AndroidConversor.py`
-  * `rosrun robot_driving camera2topic.py `
+  * `rosrun robot_core AndroidConversor.py`
+  * `rosrun robot_core camera2topic.py `
 
   * Extras
     * `rqt` running 'rqt' enables the driver to see what the camera sees and is very usefull to aid in the driving
@@ -205,7 +205,7 @@ Open 4 windows on terminator and run, on each one, each of the following command
 ## Data Acquisition
 After the driver is comfortable handling the car, the next step is to acquire the data to train the model. <br>
 
-Running `roslaunch cnn write.launch` will start the recording process.
+Running `roslaunch cnn1 physical_write.launch` will start the recording process.
 
 ### Notes
 When running a **physical_write.launch** it takes some time to start getting “usefull“ data: data with
@@ -240,7 +240,7 @@ Before training the model it's necessary to check if the csv file is clean: line
 
 To train the model:
 
-1. roslaunch cnn physical_training.launch
+1. roslaunch cnn1 physical_training.launch
 
 ![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
 
