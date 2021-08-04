@@ -1,9 +1,7 @@
 **NOTE**: This guide is undergoing completion and adjustments. Any sort of errors are expected.
-<br>
--> TODO: adjust image sizes whenever possible
+<br/>
 
-<!-- TODO: rotate source image -->
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/car.jpeg" alt="Car image" width="200"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/car.jpeg" alt="Car image" width="500"/>
 
  
 ## Hardware Requirements (outside the material already in Automec’s inventory)
