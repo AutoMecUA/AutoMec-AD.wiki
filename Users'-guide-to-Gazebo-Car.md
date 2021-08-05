@@ -8,7 +8,7 @@ This page serves currently as a proposal or reminder to the construction of a gu
 
 ![Gazebo image](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/Gazebo_Screenshot.png)
 
-# Draft
+# Guide
 ## Setup environment
 ### ROS
 ### Gazebo
