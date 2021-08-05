@@ -164,8 +164,8 @@ Trial and error from value of **0** to **5** until it works
 #### Step 4: **Setting up ROS**
   * `roscore`
   * `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
-  * `rosrun robot_core AndroidConversor.py`
-  * `rosrun robot_core camera2topic.py `
+  * `rosrun robot_driving AndroidConversor.py`
+  * `rosrun robot_driving camera2topic.py `
 
   * Extras
     * `rqt` running 'rqt' enables the driver to see what the camera sees and is very usefull to aid in the driving
