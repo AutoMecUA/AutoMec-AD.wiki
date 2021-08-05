@@ -9,13 +9,15 @@ This page serves currently as a proposal or reminder to the construction of a gu
 ![Gazebo image](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/Gazebo_Screenshot.png)
 
 # Guide
+<!--
 ## Setup environment
 ### ROS
 ### Gazebo
+-->
 
 
 ## Run
-### Gazebo + Car
+### Gazebo and Car
 
 #### Without Data Acquisition
 
