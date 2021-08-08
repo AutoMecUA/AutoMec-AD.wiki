@@ -246,10 +246,12 @@ To train the model:
 
 Expected results of the angle distribution on the permanent track look something like this image above.
 
-2. Closing these 2 tabs will start the training.
+2. Closing the 2 graph tabs will start the training.
 
-To experiment a possible better way to divide the data, we could separate in different set’s and train 
-the model in “chunks” instead of doing it all at once.
+Training results:
+
+![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/training_results.png)
+
 
 ## Autonomous Driving
 
