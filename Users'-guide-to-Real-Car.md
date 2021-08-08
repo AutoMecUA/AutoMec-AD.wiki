@@ -244,7 +244,7 @@ To train the model:
 
 ![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
 
-Expected results look something like this image above.
+Expected results of the angle distribution on the permanent track look something like this image above.
 
 2. Closing these 2 tabs will start the training.
 
@@ -252,6 +252,8 @@ To experiment a possible better way to divide the data, we could separate in dif
 the model in “chunks” instead of doing it all at once.
 
 ## Autonomous Driving
+
+![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/auto_driving.png)
 
 After the model is trained, the next step is to validate the results with real autonomous driving, 
 running `roslaunch cnn physical_driving.launch`.
