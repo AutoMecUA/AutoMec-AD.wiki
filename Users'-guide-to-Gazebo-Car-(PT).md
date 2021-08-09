@@ -26,5 +26,3 @@ Condução autónoma com um modelo previamente treinado <br>
 Condução autónoma com um modelo previamente treinado e reação aos sinais **TODO?**<br>
 ```roslaunch simulation_bringup traxxas_drive_signal1.launch model:=modelX.h5```
 
-
-[Source](https://rospibot.azw.pt/automec-ad-user-commands-v02/)
