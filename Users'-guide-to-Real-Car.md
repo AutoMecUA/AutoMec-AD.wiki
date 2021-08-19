@@ -201,7 +201,7 @@ Open 4 windows on terminator and run, on each one, each of the following command
 * `rostopic echo pub_vel`            -integer values
 * `rostopic echo pub_dir`            -integer values
 
-runnning rostopic list   prints the information about active topics
+runnning * `rostopic list`   prints the information about active topics
 ![Debug layout](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/debug_menu.png)
 
 ## Data Acquisition
