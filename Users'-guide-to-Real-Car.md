@@ -164,14 +164,15 @@ Trial and error from value of **0** to **5** until it works
 #### Step 4: **Setting up ROS**
   * `roscore`
   * `rosrun rosserial_python serial_node.py /dev/ttyUSB0`
-  * `rosrun robot_driving AndroidConversor.py`
-  * `rosrun robot_driving camera2topic.py `
+  
 
   * Extras
     * `rqt` running 'rqt' enables the driver to see what the camera sees and is very usefull to aid in the driving
     
 
 #### Step 5: Driving the circuit
+Free driving:
+* roslaunch physical_bringup traxxas_free_drive.launch
 
 Some notes about the driving:
 * It takes some practice so the driver must get used to the car before going for a “real drive” ( with 
@@ -205,10 +206,11 @@ Open 4 windows on terminator and run, on each one, each of the following command
 ## Data Acquisition
 After the driver is comfortable handling the car, the next step is to acquire the data to train the model. <br>
 
-Running `roslaunch cnn1 physical_write.launch` will start the recording process.
+Driving with intent to write:
+* roslaunch physical_bringup traxxas_drive_write.launch folder:=setX
 
 ### Notes
-When running a **physical_write.launch** it takes some time to start getting “usefull“ data: data with
+When running a **write.py** it takes some time to start getting “usefull“ data: data with
 a velocity command and a steering command, different from 0. <br>
 _The lines in the CSV file with only “0’s” **must be deleted** otherwise it has a very significant effect on the model._ <br>
 After editing the file in order for it to be saved the file must be closed. This is important to remember when joining diferent
@@ -240,7 +242,7 @@ Before training the model it's necessary to check if the csv file is clean: line
 
 To train the model:
 
-1. roslaunch cnn1 physical_training.launch
+roslaunch physical_bringup traxxas_training1.launch folder:=setX model:=modelX.h5
 
 ![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
 
@@ -257,8 +259,9 @@ Training results:
 
 ![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/auto_driving.png)
 
-After the model is trained, the next step is to validate the results with real autonomous driving, 
-running `roslaunch cnn physical_driving.launch`.
+After the model is trained, the next step is to validate the results with real autonomous driving, runnig:
+
+roslaunch physical_bringup traxxas_drive1.launch model:=modelX.h5
 
 **Note:** To stop the car, not only is necessary to **stop the process previously started, but also clicking the 
 reset button on the arduino.** This usually involves 2 people: One holds the car  above the ground 
