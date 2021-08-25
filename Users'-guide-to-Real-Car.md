@@ -69,7 +69,7 @@ To set up ROS-Mobile:
 
   2. In your laptop's terminal, type `hostname -I`. Write the output (it's your laptop's local ip) in the master url's textbox.
 
-  3. Input your phone's private ip (the one where the ROS-Mobile app is running on). If you don't know how to get it, go to (Get_Private_Ip_Link)[https://www.makeuseof.com/tag/find-ip-address-mobile-smartphone/] or search the web for other similar articles.
+  3. Input your phone's local ip (the one where the ROS-Mobile app is running on). If you don't know how to get it, go to [Get_Local_Ip_Link](https://www.makeuseof.com/tag/find-ip-address-mobile-smartphone/) or search the web for other similar articles.
 
   4. Set up widgets: 
 
