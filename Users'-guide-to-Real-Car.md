@@ -79,7 +79,7 @@ To set up ROS-Mobile:
 
 In the end, the viz should look something like this:
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/viz_example.jpg" alt="Viz Layout Example" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/VIzButton.png" alt="Viz Layout Example" width="250"/>
 
 #### Step 3
 Check if the connection is working and the PC is getting the steering/velocity values.
