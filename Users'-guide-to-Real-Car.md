@@ -73,7 +73,7 @@ To set up ROS-Mobile:
 
   4. Set up widgets: 
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_vel.jpeg" alt="Widget configuration for velocity input" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/Button1.png" alt="Widget configuration for velocity input" width="250"/>
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_dir.jpeg" alt="Widget configuration for steering input" width="250"/>
 
