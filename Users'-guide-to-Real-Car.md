@@ -88,7 +88,7 @@ After running roscore [Explain the roscore complete command?], run:
 This shows the twist messages, direction, the master (laptop) is receiving.
 
 **Notes:**
-* If the goal is to test the car with constant linear velocity then it's necessary to check if the ROS-Mobile is sending values that make sense, for example, using only 1 joystick is not enough to make the linear velocity ( Y-axis) constant, **so 2 joysticks are needed**.
+* If the goal is to test the car with constant linear velocity then it's necessary to check if the ROS-Mobile is sending values that make sense, both using the joystick ( for the direction values ) and the button ( for the velocity values ).
 * You should not change phones in the same work session.
 
 
@@ -211,9 +211,8 @@ Driving with intent to write:
 * roslaunch physical_bringup traxxas_drive_write.launch folder:=setX
 
 ### Notes
-When running a **write.py** it takes some time to start getting “usefull“ data: data with
-a velocity command and a steering command, different from 0. <br>
-_The lines in the CSV file with only “0’s” **must be deleted** otherwise it has a very significant effect on the model._ <br>
+When running a **write.py** only when commands are sent from ROS-Mobile is the data being written. <br>
+_Direction values in the CSV file with only “0’s” , **must be avoided** otherwise it could have a very significant effect on the model._ <br>
 After editing the file in order for it to be saved the file must be closed. This is important to remember when joining diferent
 sessions of training in the same csv file.
 Before starting the recording it is necessary to check the stability of the camera: if the wood 
