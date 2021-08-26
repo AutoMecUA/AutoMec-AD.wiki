@@ -82,8 +82,8 @@ In the end, the viz should look something like this:
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/VIzButton.png" alt="Viz Layout Example" width="250"/>
 
 #### Step 3
-Check if the connection is working and the PC is getting the steering/velocity values.
-After running roscore [Explain the roscore complete command?], run:
+Check if the connection is working and the PC is getting the steering values.
+After running roscore [To iniciate to ROS "service"], run:
   `rostopic echo android_input_dir`
 This shows the twist messages, direction, the master (laptop) is receiving.
 
@@ -212,7 +212,7 @@ Driving with intent to write:
 
 ### Notes
 When running a **write.py** only when commands are sent from ROS-Mobile is the data being written. <br>
-_Direction values in the CSV file with only “0’s” , **must be avoided** otherwise it could have a very significant effect on the model._ <br>
+_Direction values = 0 in the CSV file **must be avoided** otherwise it could have a significant effect on the model._ <br>
 After editing the file in order for it to be saved the file must be closed. This is important to remember when joining diferent
 sessions of training in the same csv file.
 Before starting the recording it is necessary to check the stability of the camera: if the wood 
@@ -224,8 +224,8 @@ It is good practice to indicate the conditions of the room/car when the data was
 
 The 3 columns in the csv file :
 -A Name of image 
--B Steering angle ( from the twist messages ) 
--C Velocity ( from the twist messages )
+-B Steering angle ( from the twist messages, joystick ) 
+-C Velocity ( from the boolean messages, button )
 
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png" alt="Driving log csv example" width="400"/>
