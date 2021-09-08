@@ -192,7 +192,7 @@ This is the graph after setting up ROS with the aforementioned commands.
 **Warning!** Where, in the graph, is shown /android_Input{2,3}, it should be /android_input_{vel,dir}.
 ![rqt_graph example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/rqt_graph.png)
 
-## Debugging
+## Debugging on 1 machine
 
 To better understand what is going on it is necessary to check all 4 topics related to the car control.
 Open 4 windows on terminator and run, on each one, each of the following commands (one command for each window):
@@ -203,6 +203,10 @@ Open 4 windows on terminator and run, on each one, each of the following command
 
 runnning * `rostopic list`   prints the information about active topics
 ![Debug layout](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/debug_menu.png)
+
+## Debugging on multiple machines
+
+
 
 ## Data Acquisition
 After the driver is comfortable handling the car, the next step is to acquire the data to train the model. <br>
