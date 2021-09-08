@@ -192,7 +192,8 @@ This is the graph after setting up ROS with the aforementioned commands.
 **Warning!** Where, in the graph, is shown /android_Input{2,3}, it should be /android_input_{vel,dir}.
 ![rqt_graph example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/rqt_graph.png)
 
-## Debugging on 1 machine
+## Debugging
+### Debugging on 1 machine
 
 To better understand what is going on it is necessary to check all 4 topics related to the car control.
 Open 4 windows on terminator and run, on each one, each of the following commands (one command for each window):
@@ -204,7 +205,16 @@ Open 4 windows on terminator and run, on each one, each of the following command
 runnning * `rostopic list`   prints the information about active topics
 ![Debug layout](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/debug_menu.png)
 
-## Debugging on multiple machines
+### Debugging on multiple machines
+#### Steps
+1. Get both PCs local IP: Run `hostname -I` for a computer's local IP on the current network
+2. Add the following lines to the file ~/.bashrc (replacing the content within brackets with the IP addresses provided by the ones provided previously, deleting the brackets thereafter): <br>
+```
+export ROS_MASTER_URI=http://<IP address of the computer running the ROS master (server)>:11311
+export ROS_IP= <IP address of the current computer>
+```
+
+3. Save and exit the editor (if used), then reload the bash using the `bash` command.
 
 
 
