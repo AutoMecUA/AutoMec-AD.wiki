@@ -55,11 +55,14 @@ Furthermore they also contain the basic pre-defined parameters for the context, 
 ## Robot car
 The current robot04 has 4 cameras. One is the signal camera and the other 3 are the road cameras.
 <br>
-`<jointname="camera_rgb_joint"type="fixed">`
+```
+<jointname="camera_rgb_joint"type="fixed">
+<originxyz="0.003 0.0 0.45"rpy="0 0 0"/>
+</jointname>
+```
 <br>
-`<originxyz="0.003 0.0 0.45"rpy="0 0 0"/>`
-<br>
-To change the height : z value of origin.
-Example configuration:
-...image...TODO
+To change the height : z value of origin.<br>
+To change the inclination (pitch): change the p value in origin of camera_joint.<br>
+Example configuration:<br>
+![Camera config](https://github.com/AutomecUA/AutoMec-AD/blob/Stitchers-V1/images/camera_config_1.png)
 
