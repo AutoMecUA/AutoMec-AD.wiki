@@ -1,6 +1,7 @@
 Table of contents
 1. [Gazebo Image](#gazebo-image)
 2. [Commands](#commands)
+3. [Robot car](#robot-car)
 
 
 ***
@@ -43,6 +44,22 @@ Autonomous driving using a previously trained model w/ traffic signs recognition
 Some launch files include the launch files of the nodes located in the respective packages. Those launch files are included by the final launch files.<br/>
 The purpose is to ease the refactoring when a node or a packet changes its name. It's just needed to change the names of the launch files' packets.<br/>
 Furthermore they also contain the basic pre-defined parameters for the context, avoiding that all the final launch files have those configurations.<br/>
-
 [Source](https://rospibot.azw.pt/automec-ad-user-commands-v02/)
+
+
+**Further notes**
+* cmd_vel is the "raw" velocity
+* and cmd_velin is the velocity with a threshold that if the velocity input >0.1 then velocity to the robot = 0.5 
+
+
+## Robot car
+The current robot04 has 4 cameras. One is the signal camera and the other 3 are the road cameras.
+<br>
+`<jointname="camera_rgb_joint"type="fixed">`
+<br>
+`<originxyz="0.003 0.0 0.45"rpy="0 0 0"/>`
+<br>
+To change the height : z value of origin.
+Example configuration:
+...image...TODO
 
