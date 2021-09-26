@@ -22,9 +22,9 @@ In this [video](https://www.youtube.com/watch?v=ZA7u2XPmnlo), the described inst
 
 # Setting Up ROS
 To set up ROS, just follow the instructions on the ROS [tutorials](https://wiki.ros.org/ROS/Tutorials), in the recommended order.
-1. [Link](https://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment). The steps on this tutorial are necessary because ros only works with the proper setup in terms of directory structure. The programs can't be at random locations on your PC.
+1. [Installing and Configuring Your ROS Environment](https://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment). The steps on this tutorial are necessary because ros only works with the proper setup in terms of directory structure. The programs can't be at random locations on your PC.
 <br>
-![catkin_ws](https://github.com/AutomecUA/AutoMec-AD/blob/new_ipm/images/catkin-ws.png)
+![catkin_ws](https://github.com/AutomecUA/AutoMec-AD/blob/new_ipm/images/catkin-ws.png)<br>
 Note: Your ROS workspace needs to be called catkin_ws.
 <br>
 ![ROS Folders](https://github.com/AutomecUA/AutoMec-AD/blob/new_ipm/images/ros-folders.png)
