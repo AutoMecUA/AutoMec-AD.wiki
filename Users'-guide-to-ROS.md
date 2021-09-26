@@ -26,8 +26,7 @@ To set up ROS, just follow the instructions on the ROS [tutorials](https://wiki.
 <br>
 
 ![catkin_ws](https://github.com/AutomecUA/AutoMec-AD/blob/new_ipm/images/catkin-ws.png)<br>
-Note: Your ROS workspace needs to be called catkin_ws. <br>
-Inside the catkin_ws should be the packages that you plan on working on and in the backup folder (ROS_backup, but you can choose the name) should be packages that you don't want to delete but are not currently working on.
+Note: Your ROS workspace needs to be called catkin_ws. Inside that folder should be the packages that you plan on working on and in the backup folder (ROS_backup, but you can choose the name) should be packages that you don't want to delete but are not currently working on.
 <br>
 
 ![ROS Folders](https://github.com/AutomecUA/AutoMec-AD/blob/new_ipm/images/ros-folders.png)
