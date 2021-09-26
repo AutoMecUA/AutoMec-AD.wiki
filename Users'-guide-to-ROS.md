@@ -5,8 +5,8 @@ https://wiki.ros.org/noetic/Installation/Ubuntu
 
 Follow the steps 1.1 1.2 1.3 and 1.4 -> installing the Desktop-Full Install: (Recommended)
 
-Notes on the 1.5 step:
-In other words you need to change your bash file. <!--There are many ways to use that-->
+Note on the 1.5 step:
+In other words you need to change your bash file. <!--There are many ways to do that-->
 To that you can use the gedit text editor running:
 <br>
 `gedit ~/.bashrc `
@@ -25,6 +25,7 @@ To set up ROS, just follow the instructions on the ROS [tutorials](https://wiki.
 1. [Link](https://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment). The steps on this tutorial are necessary because ros only works with the proper setup in terms of directory structure. The programs can't be at random locations on your PC.
 <br>
 ![catkin_ws](https://github.com/AutomecUA/AutoMec-AD/blob/new_ipm/images/catkin-ws.png)
+Note: Your ROS workspace needs to be called catkin_ws.
 <br>
 ![ROS Folders](https://github.com/AutomecUA/AutoMec-AD/blob/new_ipm/images/ros-folders.png)
 <br>
