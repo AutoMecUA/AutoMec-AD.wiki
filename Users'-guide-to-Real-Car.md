@@ -275,7 +275,7 @@ Training results:
 
 After the model is trained, the next step is to validate the results with real autonomous driving, runnig:
 
-roslaunch physical_bringup traxxas_drive1.launch model:=modelX.h5
+`roslaunch physical_bringup traxxas_drive1.launch model:=modelX.h5`
 
 **Note:** To stop the car, not only is necessary to **stop the process previously started, but also clicking the 
 reset button on the arduino.** This usually involves 2 people: One holds the car  above the ground 
