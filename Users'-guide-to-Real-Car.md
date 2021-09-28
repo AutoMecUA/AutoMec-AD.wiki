@@ -222,7 +222,7 @@ export ROS_IP= <IP address of the current computer>
 After the driver is comfortable handling the car, the next step is to acquire the data to train the model. <br>
 
 Driving with intent to write:
-* roslaunch physical_bringup traxxas_drive_write.launch folder:=setX
+`roslaunch physical_bringup traxxas_drive_write.launch folder:=setX`
 
 ### Notes
 When running a **write.py** only when commands are sent from ROS-Mobile is the data being written. <br>
@@ -256,7 +256,7 @@ Before training the model it's necessary to check if the csv file is clean: line
 
 To train the model:
 
-roslaunch physical_bringup traxxas_training1.launch folder:=setX model:=modelX.h5
+`roslaunch physical_bringup traxxas_training1.launch folder:=setX model:=modelX.h5`
 
 ![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
 
