@@ -1,1 +1,1 @@
-The guide here was moved to "User Guide to Real Car" wiki page.
+This wiki contains a series user guides to act as utility documents for Automec members as well as tutorials for new contributors.
