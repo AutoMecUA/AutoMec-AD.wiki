@@ -31,6 +31,10 @@ This list does not account for the material already in Automec’s inventory.
  
 4. Smartphone charger
  
+5. Powerbank (compatible with kinectic)
+
+6. Powerbank charger
+
 Note1: before starting the work with the car it is necessary to check if the car
 batteries are charged, with one of 3 ways.
 1. Using the charger with the built in mode to battery check
