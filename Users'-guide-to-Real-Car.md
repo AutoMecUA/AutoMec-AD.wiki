@@ -229,6 +229,7 @@ Driving with intent to write:
 `roslaunch physical_bringup traxxas_drive_write.launch folder:=setX`
 
 ### Notes
+Please do not change batteries during a data aquisition session, it can break the code. <br>
 When running a **write.py** only when commands are sent from ROS-Mobile is the data being written. <br>
 _Direction values = 0 in the CSV file **must be avoided** otherwise it could have a significant effect on the model._ <br>
 After editing the file in order for it to be saved the file must be closed. This is important to remember when joining diferent
