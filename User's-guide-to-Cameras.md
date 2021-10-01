@@ -14,3 +14,5 @@ After that, make and install the code: <br>
 `make` <br>
 `sudo make install` <br>
 `sudo ldconfig /usr/local/lib64/` <br>
+
+running the kinect:    freenect-glview
