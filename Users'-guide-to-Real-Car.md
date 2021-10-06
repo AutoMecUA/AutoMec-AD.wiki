@@ -54,7 +54,9 @@ Using ubuntu GUI:
 <img src="https://github.com/DanielCoelho112/AutoMec-AD/blob/dev/images/EDURAM1.png" alt="net" width="400"/>
 
 ## ROS cheatsheet
-![ROS1](https://github.com/DanielCoelho112/AutoMec-AD/blob/main/images/ros_cheatsheet.jpg)
+![ROS1](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/ROScheatsheet_catkin.pdf)
+<object data="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/ROScheatsheet_catkin.pdf" type="application/pdf" width="100%">
+</object>
 
 ## Setting up the manual driving
 
