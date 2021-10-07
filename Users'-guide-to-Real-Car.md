@@ -100,30 +100,15 @@ This shows the twist messages, direction, the master (laptop) is receiving.
 
 ## Changing the car batteries
 
-**PT** <br>
-Para começar é importante ter em atenção que o carregador usado, o Charger APC-1, já tem na sua 
-memória o programa específico para carregar as Absima GreenHorn 5000mAh de 7.4V (deve ser só ligar o 
-carregador à corrente e à bateria, iniciar o processo de carga e imediatamente começa a carregar), é 
-também importante deixar as baterias a carregar dentro da bolsa específica para o armazenamento das 
-baterias e longe de materiais inflamáveis. Para além disso, é aconselhável ligar o carregador antes de o ligar 
-à corrente ou à própria bateria. 
+Currently, Automec has the Absima GreenHorn 5000mAh 2S LiPo batteries and a Charger APC-1. This means that the batteries can hold a maximum of 8,4V and a recomended minimum of 7,4V. It should be charged on the Balance-Charge mode, and, as it is usual in LiPo batteries, it can charge at 1C, that is, in our case, 5A. The charger stops automatically as it reaches 8,4V. As it charges, it should be placed inside the fire-resistant container used for its storage. If you desire to read more into LiPo batteries, Roger's Hobby Center has a very interesting guide in [here](https://rogershobbycenter.com/lipoguide/).
 
-Início do processo de carga (ver Fig. 1):
-1. Ligar o carregador Charger APC-1 à corrente usando o cabo da entrada 8 (entrada de AC, se for 
-carregado com DC usar entrada 9); 
-2. Ligar o cabo balance ao carregador (entrada 7); 
-3. Conectar a bateria ao adaptador balance na entrada de 3 pinos (Fig.2); 
-4. Fazer a ligação entre bateria e carregador (entradas 6) com o cabo de alimentação 
-principal,tendo o cuidado de respeitar as cores no carregador, caso contrário irá aparecer uma 
-mensagem no LCD do carregador após o início da carga para inverter a polaridade (REVERSE 
-POLARITY); 
-5. Selecionar os parâmetros corretos para a carga da bateria, começar por selecionar o tipo de 
-bateria (LIPO Battery), 2 células (2 S), 5000mAh (C = 5000mAh) e 0.8 A usando os botões START 
-and STOP e mais e menos para gravar e passar para o próximo parâmetro e aumentar e diminuir
-os valores de cada parâmetro. As baterias devem ser carregadas no BALANCE MODE para 
-garantir que as células têm a mesma tensão; 
-6. Finalmente, basta carregar no botão START durante 2 segundos e é iniciado o processo de 
-carga.
+A few simple steps in order to correctly charge the battery:
+1. Connect the charger to your domestic electricity using plug 8;
+2. Connect balance adapter cable to the charger on plug 7;
+3. Connect the battery to the first plug in the balance adapter;
+4. Connect the battery to the charger, using plug 6. Be careful and connect according to the colours. That is, the red cable to the red plug and the black cable to the black plug;
+5. Select the battery tipo (LIPO Battery), select the mode (BAL-CHR), number of cells (2S), battery capacity (5000mAh) and the charging current (5A). You can select these parameters using the START button to confirm, the plus (+) button to increase, the minus (-) button to decrease and the STOP button to return to the last parameter;
+6. Press the START button during 2 seconds to start the charging process.
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_exterior.png" alt="Exterior description of battery layout" />
 
@@ -134,13 +119,6 @@ carga.
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_current_values.png" alt="Example of battery values of the electric current" width="450"/>
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_2s.jpg" alt="Battery 2s" width="250"/>
-
-Notes:
-There are 3 modes to charge the batteries: BALANCE, CHARGE and STORAGE.
-During a work session when it is known that a battery is going to be used in the short term the
-recommended mode is **CHARGE**: this charges the battery faster.
-After the work session when the batteries are going to be stored for a long period of time the
-recommended mode is **STORAGE**.
 
 
 ## Manually Driving the car
