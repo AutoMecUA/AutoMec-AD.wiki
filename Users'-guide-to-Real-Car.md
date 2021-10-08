@@ -156,9 +156,11 @@ Trial and error from value of **0** to **5** until it works
 
 #### Step 5: Driving the circuit
 Free driving:
-* roslaunch physical_bringup traxxas_free_drive.launch
+* `roslaunch physical_bringup traxxas_free_drive.launch`
 
-roslaunch physical_bringup traxxas_free_drive_kinectic.launch
+Free driving with kinectic:
+* `roslaunch physical_bringup  traxxas_free_drive_kinectic.launch`
+
 
 Some notes about the driving:
 * It takes some practice so the driver must get used to the car before going for a “real drive” ( with 
