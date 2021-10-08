@@ -253,13 +253,17 @@ with cnn1:
 
 
 with cnn2:
+
 regular cnn2 (constant speed):
+
 `roslaunch physical_bringup traxxas_training2a.launch.launch folder:=setX model:=modelX.h5`
 
 cnn2 with transfer learning (constant speed):
+
 `roslaunch physical_bringup traxxas_training2a_tf.launch.launch folder:=setX model:=modelX.h5`
 
 cnn2 with variable speed:
+
 `roslaunch physical_bringup traxxas_training2av.launch.launch folder:=setX model:=modelX.h5`
 
 ![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
