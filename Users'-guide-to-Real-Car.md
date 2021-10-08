@@ -254,7 +254,9 @@ with cnn1:
 
 with cnn2:
 `roslaunch physical_bringup traxxas_training2a.launch.launch folder:=setX model:=modelX.h5`
+
 `roslaunch physical_bringup traxxas_training2a_tf.launch.launch folder:=setX model:=modelX.h5`
+
 `roslaunch physical_bringup traxxas_training2av.launch.launch folder:=setX model:=modelX.h5`
 
 ![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
