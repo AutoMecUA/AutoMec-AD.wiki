@@ -1,3 +1,5 @@
+![Kinectic Image](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/Kinectic.JPG)
+
 A crucial instrument for every autonomous vehicle is a RGBD (Red Green Blue Depth) Camera. One of the most accessible and affordable ones is the Kinect. To use it, a wide array of drivers and packages are needed. The one mostly used here is the open source *libfreenect*. The setup will be described here. It is known to be compatible with Ubuntu 20.04 and ROS Noetic. <br>
 
 Firstly, install all the dependecies needed: <br>
