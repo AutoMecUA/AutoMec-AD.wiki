@@ -212,6 +212,9 @@ After the driver is comfortable handling the car, the next step is to acquire th
 Driving with intent to write:
 `roslaunch physical_bringup traxxas_drive_write.launch folder:=setX`
 
+Driving with kinectic with intent to write:
+`roslaunch physical_bringup traxxas_drive_write_kinect.launch folder:=setX`
+
 ### Notes
 Please do not change batteries during a data aquisition session, it can break the code. <br>
 When running a **write.py** only when commands are sent from ROS-Mobile is the data being written. <br>
@@ -245,11 +248,18 @@ Before training the model it's necessary to check if the csv file is clean: line
 
 To train the model:
 
+with cnn1:
 `roslaunch physical_bringup traxxas_training1.launch folder:=setX model:=modelX.h5`
+
+
+with cnn2:
+`roslaunch physical_bringup traxxas_training2a.launch.launch folder:=setX model:=modelX.h5`
+`roslaunch physical_bringup traxxas_training2a_tf.launch.launch folder:=setX model:=modelX.h5`
+`roslaunch physical_bringup traxxas_training2av.launch.launch folder:=setX model:=modelX.h5`
 
 ![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
 
-Expected results of the angle distribution on the permanent track look something like this image above.
+Expected results of the angle distribution on the permanent track in DEM look something like this image above.
 
 2. Closing the 2 graph tabs will start the training.
 
@@ -264,8 +274,17 @@ Training results:
 
 After the model is trained, the next step is to validate the results with real autonomous driving, runnig:
 
+driving with cnn1 models (constant speed):
 `roslaunch physical_bringup traxxas_drive1.launch model:=modelX.h5`
 
+driving with cnn2 models (constant speed):
+`roslaunch physical_bringup traxxas_drive2a.launch model:=modelX.h5`
+
+driving with cnn2 models (*variable* speed):
+`roslaunch physical_bringup traxxas_drive2av.launch model:=modelX.h5`
+
+
+driving
 **Note:** To stop the car, not only is necessary to **stop the process previously started, but also clicking the 
 reset button on the arduino.** This usually involves 2 people: One holds the car  above the ground 
 and the other closes the process and resets the arduino.
