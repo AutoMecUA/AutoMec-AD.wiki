@@ -281,7 +281,7 @@ Training results:
 
 ![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/auto_driving.png)
 
-After the model is trained, the next step is to validate the results with real autonomous driving, runnig:
+After the model is trained, the next step is to validate the results with real autonomous driving, running:
 
 
 driving with cnn1 models (constant speed):
