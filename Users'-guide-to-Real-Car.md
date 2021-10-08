@@ -274,11 +274,14 @@ Training results:
 
 After the model is trained, the next step is to validate the results with real autonomous driving, runnig:
 
+
 driving with cnn1 models (constant speed):
 `roslaunch physical_bringup traxxas_drive1.launch model:=modelX.h5`
 
+
 driving with cnn2 models (constant speed):
 `roslaunch physical_bringup traxxas_drive2a.launch model:=modelX.h5`
+
 
 driving with cnn2 models (*variable* speed):
 `roslaunch physical_bringup traxxas_drive2av.launch model:=modelX.h5`
