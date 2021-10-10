@@ -16,7 +16,7 @@
 
 ***
 ## Image of the car
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/car.jpeg" alt="Car image" width="500"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/car.jpeg" alt="Car image" width="500"/>
 
  
 ## Hardware Requirements
@@ -51,7 +51,7 @@ Note3: the terminal usually used is *terminator*
 
 Using ubuntu GUI:
  
-<img src="https://github.com/DanielCoelho112/AutoMec-AD/blob/dev/images/EDURAM1.png" alt="net" width="400"/>
+<img src="https://github.com/DanielCoelho112/AutoMec-AD/blob/doc/wiki/images/EDURAM1.png" alt="net" width="400"/>
 
 ## ROS cheatsheet
 ![ROS_cheatsheet1](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/ROScheatsheet_catkin-1.png)
@@ -71,7 +71,7 @@ To set up ROS-Mobile:
 
   1. Copy the parts not crossed out of the ip configurations from the following screenshot:
 
-<img src="https://github.com/DanielCoelho112/AutoMec-AD/blob/dev/images/master_config.jpg" alt="ROS Mobile ip configurations" width="250"/>
+<img src="https://github.com/DanielCoelho112/AutoMec-AD/blob/doc/wiki/images/master_config.jpg" alt="ROS Mobile ip configurations" width="250"/>
 
   2. In your laptop's terminal, type `hostname -I`. Write the output (it's your laptop's local ip) in the master url's textbox.
 
@@ -79,13 +79,13 @@ To set up ROS-Mobile:
 
   4. Set up widgets: 
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/Button1.png" alt="Widget configuration for velocity input" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/Button1.png" alt="Widget configuration for velocity input" width="250"/>
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/widget_config_dir.jpeg" alt="Widget configuration for steering input" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/widget_config_dir.jpeg" alt="Widget configuration for steering input" width="250"/>
 
 In the end, the viz should look something like this:
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/VIzButton.png" alt="Viz Layout Example" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/VIzButton.png" alt="Viz Layout Example" width="250"/>
 
 #### Step 3
 Check if the connection is working and the PC is getting the steering values.
@@ -110,15 +110,15 @@ A few simple steps in order to correctly charge the battery:
 5. Select the battery tipo (LIPO Battery), select the mode (BAL-CHR), number of cells (2S), battery capacity (5000mAh) and the charging current (5A). You can select these parameters using the START button to confirm, the plus (+) button to increase, the minus (-) button to decrease and the STOP button to return to the last parameter;
 6. Press the START button during 2 seconds to start the charging process.
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_exterior.png" alt="Exterior description of battery layout" />
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/battery_exterior.png" alt="Exterior description of battery layout" />
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables1.jpg" alt="Photo of battery cables mapping - 1" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/battery_cables1.jpg" alt="Photo of battery cables mapping - 1" width="250"/>
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_cables2.jpg" alt="Photo of battery cables mapping - 2" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/battery_cables2.jpg" alt="Photo of battery cables mapping - 2" width="250"/>
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_current_values.png" alt="Example of battery values of the electric current" width="450"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/battery_current_values.png" alt="Example of battery values of the electric current" width="450"/>
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/battery_2s.jpg" alt="Battery 2s" width="250"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/battery_2s.jpg" alt="Battery 2s" width="250"/>
 
 
 ## Manually Driving the car
@@ -178,7 +178,7 @@ current ROS computational graph.
 This is the graph after setting up ROS with the aforementioned commands.
 <br>
 **Warning!** Where, in the graph, is shown /android_Input{2,3}, it should be /android_input_{vel,dir}.
-![rqt_graph example](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/rqt_graph.png)
+![rqt_graph example](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/rqt_graph.png)
 
 ## Debugging
 ### Debugging on 1 machine
@@ -191,7 +191,7 @@ Open 4 windows on terminator and run, on each one, each of the following command
 * `rostopic echo pub_dir`            -integer values being sent to the arduino
 
 runnning * `rostopic list`   prints the information about active topics
-![Debug layout](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/debug_menu.png)
+![Debug layout](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/debug_menu.png)
 
 ### Debugging on multiple machines
 #### Steps
@@ -234,12 +234,12 @@ The 3 columns in the csv file :
 -C Velocity ( from the boolean messages, button )
 
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/driving_log_csv_example.png" alt="Driving log csv example" width="400"/>
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/road_images_folder.png" alt="Road Images folder" width="400"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/driving_log_csv_example.png" alt="Driving log csv example" width="400"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/road_images_folder.png" alt="Road Images folder" width="400"/>
 
 One way to select a big number of lines, to delete for example, is to manually insert the number of the lines in the upper left corner in green.
 
-<img src="https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/sheets_selection.png" alt="Sheets selection" width="450"/>
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/sheets_selection.png" alt="Sheets selection" width="450"/>
 
 
 ## Training the model
@@ -266,7 +266,7 @@ cnn2 with variable speed:
 
 `roslaunch physical_bringup traxxas_training2av.launch.launch folder:=setX model:=modelX.h5`
 
-![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/steering_angle_distribution.png)
+![Steering angle distribution](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/steering_angle_distribution.png)
 
 Expected results of the angle distribution on the permanent track in DEM look something like this image above.
 
@@ -274,12 +274,12 @@ Expected results of the angle distribution on the permanent track in DEM look so
 
 Training results:
 
-![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/training_results.png)
+![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/training_results.png)
 
 
 ## Autonomous Driving
 
-![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/auto_driving.png)
+![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/auto_driving.png)
 
 After the model is trained, the next step is to validate the results with real autonomous driving, running:
 
