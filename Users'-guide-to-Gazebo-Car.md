@@ -8,7 +8,7 @@ Table of contents
 
 
 ## Gazebo Image
-![Gazebo image](https://github.com/AutomecUA/AutoMec-AD/blob/dev/images/Gazebo_Screenshot.png)
+![Gazebo image](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/Gazebo_Screenshot.png)
 
 
 ## Commands
