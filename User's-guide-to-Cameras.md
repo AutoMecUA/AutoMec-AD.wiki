@@ -4,7 +4,7 @@ A crucial instrument for every autonomous vehicle is a RGBD (Red Green Blue Dept
 
 Firstly, install all the dependecies needed: <br>
 ```
-sudo apt-get install git-core cmake freeglut3-dev pkg-config build-essential libxmu-dev libxi-dev libusb-1.0-0-dev
+sudo apt-get install git-core cmake freeglut3-dev pkg-config build-essential libxmu-dev libxi-dev libusb-1.0-0-dev ros-noetic-rgbd-launch
 ```
 
 With that out of the way, download the libfreenect repository to the directory of your liking: <br>
@@ -35,7 +35,7 @@ Now, if you already have your catkin workspace directory created, you just need 
 cd ~/catkin_ws/src
 git clone https://github.com/ros-drivers/freenect_stack.git
 ```
-In order to ROS recognise the examples from freenect you must use a make command:
+In order to ROS recognize the examples from freenect you must use a make command:
 
 ```
 cd ..
@@ -46,6 +46,7 @@ Now ROS need to find where the files are going to, so for that:
 ```
 source devel/setup.sh
 ```
+
 
 Finally, you just need to launch the freenect example to have the topics sent from Kinect.
 
