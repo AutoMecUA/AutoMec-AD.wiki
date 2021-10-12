@@ -64,5 +64,5 @@ The current robot04 has 4 cameras. One is the signal camera and the other 3 are 
 To change the height : z value of origin.<br>
 To change the inclination (pitch): change the p value in origin of camera_joint.<br>
 Example configuration:<br>
-![Camera config](https://github.com/AutomecUA/AutoMec-AD/blob/Stitchers-V1/images/camera_config_1.png)
+![Camera config](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/camera_config_1.png)
 
