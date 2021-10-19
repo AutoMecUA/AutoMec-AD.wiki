@@ -287,6 +287,8 @@ After the model is trained, the next step is to validate the results with real a
 driving with cnn1 models (constant speed):
 `roslaunch physical_bringup traxxas_drive1.launch model:=modelX.h5`
 
+`roslaunch physical_bringup traxxas_drive1_kinect.launch model:=modelX.h5`
+
 
 driving with cnn2 models (constant speed):
 `roslaunch physical_bringup traxxas_drive2a.launch model:=modelX.h5`
