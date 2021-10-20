@@ -14,8 +14,7 @@ Table of contents
 ## Commands
 
 Set up ros-mobile: <br>
-[Link](https://github.com/AutomecUA/AutoMec-AD/wiki/Users'-guide-to-Real-Car#setting-up-the-manual-driving) <br>
-Follow step 2 on the above link, however the topic names should be different, as follows:
+Follow step 2 on this [link](https://github.com/AutomecUA/AutoMec-AD/wiki/Users'-guide-to-Real-Car#setting-up-the-manual-driving), however the topic names should be different, as follows:
 * android_input_vel -> cmd_vel
 * android_input_dir -> cmd_dir
 
