@@ -13,6 +13,7 @@
 10. [Data Acquisition](#data-acquisition)
 11. [Training the model](#training-the-model)
 12. [Autonomous Driving](#autonomous-driving)
+13. [Signal Recognition](#signal-recognition)
 
 ***
 ## Image of the car
@@ -281,24 +282,43 @@ Training results:
 
 ![Autonomous driving](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/auto_driving.png)
 
-After the model is trained, the next step is to validate the results with real autonomous driving, running:
+After the model is trained, the next step is to validate the results with real autonomous driving.
 
 
-driving with cnn1 models (constant speed):
-`roslaunch physical_bringup traxxas_drive1.launch model:=modelX.h5`
+If it's driven with cnn1 models: <br>
+`roslaunch physical_bringup traxxas_drive1.launch model:=modelX.h5` - using an USB camera. <br>
 
-`roslaunch physical_bringup traxxas_drive1_kinect.launch model:=modelX.h5`
-
-
-driving with cnn2 models (constant speed):
-`roslaunch physical_bringup traxxas_drive2a.launch model:=modelX.h5`
+`roslaunch physical_bringup traxxas_drive1_kinect.launch model:=modelX.h5` - using a Kinect V1. <br>
 
 
-driving with cnn2 models (*variable* speed):
-`roslaunch physical_bringup traxxas_drive2av.launch model:=modelX.h5`
+If it's driven with cnn2 models with constant speed: <br>
+`roslaunch physical_bringup traxxas_drive2a.launch model:=modelX.h5` - using an USB camera. <br>
+
+`roslaunch physical_bringup traxxas_drive2a_kinect.launch model:=modelX.h5` - using a Kinect V1. <br>
 
 
-driving
+
+If it's driven with cnn2 models with variable speed: <br>
+
+`roslaunch physical_bringup traxxas_drive2av.launch model:=modelX.h5` - using an USB camera. <br>
+
+`roslaunch physical_bringup traxxas_drive2av_kinect.launch model:=modelX.h5` - using a Kinect V1. <br>
+
+
 **Note:** To stop the car, not only is necessary to **stop the process previously started, but also clicking the 
 reset button on the arduino.** This usually involves 2 people: One holds the car  above the ground 
 and the other closes the process and resets the arduino.
+
+## Signal Recognition
+
+Signal recognition is an import part for the robot. For that purpose, a couple of cameras are needed, one for lane detection, other for signal detection. The code is built for a Kinect V1 used on lane recognition and an USB camera used on signal recognition. <br>
+
+To try the signal recognition detached from the rest of the autonomous driving, use: <br>
+
+`roslaunch physical_bringup signal_usb.launch` <br>
+
+To use the signal recognition in conjunction with the ML driving, use: <br>
+
+`roslaunch physical_bringup traxxas_drive_signal1.launch model:=modelX.h5` - using CNN1. <br>
+
+`roslaunch physical_bringup traxxas_drive_signal2a.launch model:=modelX.h5` - using CNN2 with constant velocity. <br>
