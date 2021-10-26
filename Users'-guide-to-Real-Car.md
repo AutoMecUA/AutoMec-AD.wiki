@@ -315,7 +315,7 @@ Signal recognition is an import part for the robot. For that purpose, a couple o
 
 To try the signal recognition detached from the rest of the autonomous driving, use: <br>
 
-`roslaunch physical_bringup signal_usb.launch` <br>
+`roslaunch physical_bringup signal_usbcam.launch` <br>
 
 To use the signal recognition in conjunction with the ML driving, use: <br>
 
