@@ -179,7 +179,7 @@ current ROS computational graph.
 This is the graph after setting up ROS with the aforementioned commands.
 <br>
 **Warning!** Where, in the graph, is shown /android_Input{2,3}, it should be /android_input_{vel,dir}.
-![rqt_graph example](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/rqt_graph.png)
+![rqt_graph example](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/new_rqt_graph.png)
 
 ## Debugging
 ### Debugging on 1 machine
