@@ -19,7 +19,9 @@ Follow step 2 on this [link](https://github.com/AutomecUA/AutoMec-AD/wiki/Users'
 * android_input_dir -> cmd_dir
 
 Free driving for testing purposes: <br>
-```roslaunch simulation_bringup traxxas_free_drive.launch```<br/> (currently launches robot04)
+lauching robot 04:
+```roslaunch simulation_bringup traxxas_free_drive.launch```<br/> 
+launching robot 05:
 ```roslaunch simulation_bringup traxxas_free_drive5.launch```<br/> (launches robot 05) 
 
 
