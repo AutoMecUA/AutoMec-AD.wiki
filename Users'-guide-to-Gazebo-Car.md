@@ -20,6 +20,8 @@ Follow step 2 on this [link](https://github.com/AutomecUA/AutoMec-AD/wiki/Users'
 
 Free driving for testing purposes: <br>
 ```roslaunch simulation_bringup traxxas_free_drive.launch```<br/>
+```roslaunch simulation_bringup traxxas_free_drive5.launch```<br/>
+
 
 Session for data gathering and saving for subsequent training: <br>
 ```roslaunch simulation_bringup traxxas_drive_write.launch folder:=setX```<br/>
