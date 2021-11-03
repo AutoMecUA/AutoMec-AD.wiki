@@ -19,8 +19,8 @@ Follow step 2 on this [link](https://github.com/AutomecUA/AutoMec-AD/wiki/Users'
 * android_input_dir -> cmd_dir
 
 Free driving for testing purposes: <br>
-```roslaunch simulation_bringup traxxas_free_drive.launch```<br/>
-```roslaunch simulation_bringup traxxas_free_drive5.launch```<br/>
+```roslaunch simulation_bringup traxxas_free_drive.launch```<br/> (currently launches robot04)
+```roslaunch simulation_bringup traxxas_free_drive5.launch```<br/> (launches robot 05) 
 
 
 Session for data gathering and saving for subsequent training: <br>
@@ -63,7 +63,7 @@ The current robot04 has 4 cameras. One is the signal camera and the other 3 are 
 ```
 <br>
 To change the height : z value of origin.<br>
-To change the inclination (pitch): change the p value in origin of camera_joint.<br>
+To change the inclination (**ROLL** , the roll parameter as is defined is the regular pitch in general terms): change the r value in origin of camera_joint.<br>
 Example configuration:<br>
 ![Camera config](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/camera_config_1.png)
 
