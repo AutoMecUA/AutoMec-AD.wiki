@@ -1,5 +1,5 @@
 Table of contents
-1. [Gazebo Image](#gazebo-image)
+1. [Dependencies](#gazebo-image)
 2. [Commands](#commands)
 3. [Robot car](#robot-car)
 
@@ -7,7 +7,9 @@ Table of contents
 ***
 
 
-## Gazebo Image
+## Dependencies
+To run the code on the virtual environment, you'll need to install these dependencies:
+``sudo apt-get install ros-noetic-ros-controllers ros-noetic-ackermann-msgs``
 ![Gazebo image](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/Gazebo_Screenshot.png)
 
 
