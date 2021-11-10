@@ -8,8 +8,10 @@ Table of contents
 
 
 ## Dependencies
-To run the code on the virtual environment, you'll need to install these dependencies:
-``sudo apt-get install ros-noetic-ros-controllers ros-noetic-ackermann-msgs``
+To run the code on the virtual environment, you'll need to install these dependencies:  <br>
+
+``sudo apt-get install ros-noetic-ros-controllers ros-noetic-ackermann-msgs`` <br>
+
 ![Gazebo image](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/Gazebo_Screenshot.png)
 
 
