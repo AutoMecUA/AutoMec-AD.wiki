@@ -87,7 +87,7 @@ In the robot steering window, the topic is _/cmd_vel_ (note: verify there are no
 ## _rqt_graph_
 
 <img src="https://github.com/AutoMecUA/AutoMec-AD/blob/doc/wiki/images/gazebo_rqt_graph.png"
-alt="Gazebo rqt graph" width="800" height="400"/>
+alt="Gazebo rqt graph" width="1000" height="170"/>
 
 This is the gazebo rqt graph when the _/cmd_vel_ is the selected topic.
 
@@ -106,7 +106,13 @@ Train with a saved session's data:
 ## Autonomous Driving
 
 After the model is trained, the robot is ready for driving autonomously.
-Run:
+Run:<br>
 `roslaunch simulation_bringup traxxas_drive1.launch model:=modelX.h5`
 `roslaunch simulation_bringup traxxas_drive2a.launch model:=modelX.h5`
 `roslaunch simulation_bringup traxxas_drive2av.launch model:=modelX.h5`
+
+Autonomous driving using a previously trained model w/ traffic signs recognition.
+Run:<br>
+`roslaunch simulation_bringup traxxas_drive_signal1.launch model:=modelX.h5`
+`roslaunch simulation_bringup traxxas_drive_signal2a.launch model:=modelX.h5`
+`roslaunch simulation_bringup traxxas_drive_signal2av.launch model:=modelX.h5`
