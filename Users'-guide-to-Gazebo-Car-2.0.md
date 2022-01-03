@@ -87,7 +87,7 @@ In the robot steering window, the topic is _/cmd_vel_ (note: verify there are no
 ## _rqt_graph_
 
 <img src="https://github.com/AutoMecUA/AutoMec-AD/blob/doc/wiki/images/gazebo_rqt_graph.png"
-alt="Gazebo rqt graph" width="400" height="400"/>
+alt="Gazebo rqt graph" width="800" height="400"/>
 
 This is the gazebo rqt graph when the _/cmd_vel_ is the selected topic.
 
