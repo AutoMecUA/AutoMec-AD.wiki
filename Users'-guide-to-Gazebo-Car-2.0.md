@@ -64,4 +64,49 @@ Recommendation: When making permanent changes in the robot parameters, it is adv
 
 ## Launch a free drive
 
-...
+<img src="https://github.com/AutoMecUA/AutoMec-AD/blob/doc/wiki/images/rqt_gazebo.png"
+alt="Rqt Gazebo" width="500" height="400"/>
+
+To launch a free drive, which includes the world + the robot05, run:<br>
+`roslaunch simulation_bringup traxxas_free_drive.launch`
+
+To test if everything works fine without driving the car, run:<br>
+`rostopic pub -r 10 /cmd_vel geometry_msgs/Twist  '{linear:  {x: 0.1, y: 0.0, z: 0.0}, angular: {x: 0.0,y: 0.0,z: 0.0}}'`.
+This pushes the car forward.
+
+In order to manually drive the car, run `rqt`.
+
+The two necessary services are:
+ * Image View (from plugins-> visualization), which shows the camera output
+ * Robot Steering (from robot tools), which enables the driving process
+
+In the rqt image view window, to select the **lane kinect camara center**'s output, choose _/3d_image/image_raw_.
+
+In the robot steering window, the topic is _/cmd_vel_ (note: verify there are no spaces in the topic name).
+
+## _rqt_graph_
+
+<img src="https://github.com/AutoMecUA/AutoMec-AD/blob/doc/wiki/images/gazebo_rqt_graph.png"
+alt="Gazebo rqt graph" width="400" height="400"/>
+
+This is the gazebo rqt graph when the _/cmd_vel_ is the selected topic.
+
+## Data acquisition
+
+Session for data gathering and saving for subsequent training: <br>
+`roslaunch simulation_bringup traxxas_drive_write.launch folder:=setX`
+
+## Training the model
+
+Train with a saved session's data:
+`roslaunch simulation_bringup traxxas_training1.launch folder:=setX model:=modelX.h5`
+`roslaunch simulation_bringup traxxas_training2a.launch folder:=setX model:=modelX.h5`
+`roslaunch simulation_bringup traxxas_training2av.launch folder:=setX model:=modelX.h5`
+
+## Autonomous Driving
+
+After the model is trained, the robot is ready for driving autonomously.
+Run:
+`roslaunch simulation_bringup traxxas_drive1.launch model:=modelX.h5`
+`roslaunch simulation_bringup traxxas_drive2a.launch model:=modelX.h5`
+`roslaunch simulation_bringup traxxas_drive2av.launch model:=modelX.h5`
