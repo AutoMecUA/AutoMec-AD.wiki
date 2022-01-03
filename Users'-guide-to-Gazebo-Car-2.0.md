@@ -107,12 +107,12 @@ Train with a saved session's data:
 
 After the model is trained, the robot is ready for driving autonomously.
 Run:<br>
-`roslaunch simulation_bringup traxxas_drive1.launch model:=modelX.h5`
-`roslaunch simulation_bringup traxxas_drive2a.launch model:=modelX.h5`
-`roslaunch simulation_bringup traxxas_drive2av.launch model:=modelX.h5`
+`roslaunch simulation_bringup traxxas_drive1.launch model:=modelX.h5`<br>
+`roslaunch simulation_bringup traxxas_drive2a.launch model:=modelX.h5`<br>
+`roslaunch simulation_bringup traxxas_drive2av.launch model:=modelX.h5`<br>
 
 Autonomous driving using a previously trained model w/ traffic signs recognition.
 Run:<br>
-`roslaunch simulation_bringup traxxas_drive_signal1.launch model:=modelX.h5`
-`roslaunch simulation_bringup traxxas_drive_signal2a.launch model:=modelX.h5`
-`roslaunch simulation_bringup traxxas_drive_signal2av.launch model:=modelX.h5`
+`roslaunch simulation_bringup traxxas_drive_signal1.launch model:=modelX.h5`<br>
+`roslaunch simulation_bringup traxxas_drive_signal2a.launch model:=modelX.h5`<br>
+`roslaunch simulation_bringup traxxas_drive_signal2av.launch model:=modelX.h5`<br>
