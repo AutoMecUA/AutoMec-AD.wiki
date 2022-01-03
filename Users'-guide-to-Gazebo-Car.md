@@ -71,5 +71,4 @@ The current robot04 has 4 cameras. One is the signal camera and the other 3 are 
 To change the height : z value of origin.<br>
 To change the inclination (**ROLL** , the roll parameter as is defined is the regular pitch in general terms): change the r value in origin of camera_joint.<br>
 Example configuration:<br>
-![Camera config](https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/camera_config_1.png)
-
+<img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/camera_config_1.png" alt="Camera config" width="275" height="300"/>
