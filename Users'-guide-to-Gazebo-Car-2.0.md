@@ -98,7 +98,7 @@ Session for data gathering and saving for subsequent training: <br>
 
 ## Training the model
 
-Train with a saved session's data:
+Train with a saved session's data: <br>
 `roslaunch simulation_bringup traxxas_training1.launch folder:=setX model:=modelX.h5`<br>
 `roslaunch simulation_bringup traxxas_training2a.launch folder:=setX model:=modelX.h5`<br>
 `roslaunch simulation_bringup traxxas_training2av.launch folder:=setX model:=modelX.h5`<br>
