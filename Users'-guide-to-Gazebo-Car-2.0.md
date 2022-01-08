@@ -12,7 +12,7 @@ To launch just the world itself, run:<br>
 `roslaunch simulation_environment arena.launch`
 
 In addition, after running the previous command, to launch the signal panel, run:<br>
-`roslaunch simulation_environment signal_panel.run`<br>
+`roslaunch simulation_bringup signal_panel.launch`<br>
 ![Signal_Panel](https://github.com/AutoMecUA/AutoMec-AD/blob/doc/wiki/images/Signal_panel.png)
 
 Without terminating this window, by pressing the different numbers, the signal panel changes.
@@ -116,3 +116,6 @@ Run:<br>
 `roslaunch simulation_bringup traxxas_drive_signal1.launch model:=modelX.h5`<br>
 `roslaunch simulation_bringup traxxas_drive_signal2a.launch model:=modelX.h5`<br>
 `roslaunch simulation_bringup traxxas_drive_signal2av.launch model:=modelX.h5`<br>
+
+Remember, to control the signs, use: <br>
+`roslaunch simulation_bringup signal_panel.launch`<br>
