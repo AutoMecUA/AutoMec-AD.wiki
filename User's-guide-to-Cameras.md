@@ -9,7 +9,7 @@ sudo apt-get install git-core cmake freeglut3-dev pkg-config build-essential lib
 
 With that out of the way, download the libfreenect repository to the directory of your liking: <br>
 ```
-git clone git://github.com/OpenKinect/libfreenect.git
+git clone https://github.com/OpenKinect/libfreenect.git
 ```
 After that, make and install the code: <br>
 
