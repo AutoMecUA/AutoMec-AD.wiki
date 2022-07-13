@@ -1,5 +1,7 @@
 ## Pre-requisites
 **Dependencies**<br>
+First, make sure you have [ros](http://wiki.ros.org/Installation) installed on your machine.
+
 To run the code on the virtual environment, you need to install these dependencies:<br>
 `sudo apt-get install ros-noetic-ros-controllers ros-noetic-ackermann-msgs`
 
