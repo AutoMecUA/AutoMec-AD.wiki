@@ -54,13 +54,3 @@ Finally, you just need to launch the freenect example to have the topics sent fr
 roslaunch freenect_launch freenect.launch depth_registration:=true
 ```
 
-
-To run just the web camera at home without the car to test the signal recognition run 2 launch files:
-
-Note: the int_camera_id needs to be the correct one, test and try from 0 to 2 usually works.
-
-roslaunch signal_recognition signal_panel_recognition.launch 
-
-roslaunch robot_driving physical_camera.launch 
-
-
