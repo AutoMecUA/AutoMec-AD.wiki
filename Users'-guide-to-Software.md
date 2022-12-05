@@ -1,8 +1,6 @@
 # Table of Contents
-1. [Hardware Requirements](#hardware-requirements)
-2. [Accessing EDUROAM](#accessing-eduroam)
-3. [Manual Control](#manual-control)
-4. [Car Batteries](#car-batteries)
+1. [Software Requirements](#software-requirements)
+2. [AutoMec's Code](#automecs-code)
 
 ***
  
@@ -130,4 +128,116 @@ roslaunch freenect_launch freenect.launch depth_registration:=true
 ```
 
 # AutoMec's Code
+Nextly, instructions to run our code will be presented.
+
+## Bringup
+This section will focus on how to bringup an environment for both simulation and real situations.
+### Simulation
+To start Gazebo, a physics simulator, use:
+```
+roslaunch prometheus_gazebo arena.launch
+```
+And use the following command to start the signal panel at the crosswalk:
+
+```
+roslaunch prometheus_gazebo signal_panel.launch
+```
+
+To spawn the car in simulation, please use:
+```
+roslaunch prometheus_bringup bringup.launch sim:=true
+```
+
+
+### Real
+
+
+To launch the car in a real environment, please use:
+```
+roslaunch prometheus_bringup bringup.launch
+```
+
+
+### Common commands
+Optionally, you can also add some visualization, and control with a game console controller:
+
+```
+roslaunch prometheus_bringup bringup.launch sim:=*add environment used* visualize:=true controller:=true
+```
+
+You can also change the linear velocity in m/s:
+
+```
+roslaunch prometheus_bringup bringup.launch sim:=*add environment used* linear_velocity:=0.5
+```
+
+All these parameters are interchangeable and can be used simultaneously.
+
+## CNN
+
+Our approaches uses a Convolutional Neural Network (CNN) to control the car. The CNN needs two steps before running a model:
+* Dataset Writing
+* Model Training
+
+### Dataset Writing
+
+To write the dataset, please run:
+
+```
+roslaunch prometheus_driving dataset_writing.launch
+```
+
+A window shall appear with the view of the top camera. When the car is moving, the dataset is recording. 
+
+To save the dataset, press "s" on the window. After pressing "s", a comment prompt is presented in the command line. Add a comment if you wish to.
+
+To quit without saving, press "q".
+
+[comment]: <> (TODO: add image of window)
+
+### Model Training
+
+To train the model, run the script `ml_training.ipynb`, from package `prometheus_driving`.
+
+This script is can only be used inside an IDE, such as VSCode.
+
+Select the respective dataset in the second block, in the variable:
+
+```
+# path to the folder, or to the new folder to be created 
+PATH = "../data/gazebo-14-11-22h28m35s/"
+```
+
+### Running the model
+To run the model, please use:
+
+```
+roslaunch prometheus_driving ml_driving.launch model:=*insert model name*
+```
+
+## Signal recognition
+To launch the signal detection, please use:
+
+```
+roslaunch prometheus_signal_recognition signal_recognition.launch 
+```
+If you already define the color mask, run this command instead:
+
+```
+roslaunch prometheus_signal_recognition signal_recognition.launch mask_mode:=false
+```
+
+If you want to run the model without using the signal detection, please launch the following command to start the driving:
+
+```
+rostopic pub /signal_detected std_msgs/String "pForward"
+```
+
+## Complete Driving
+
+If you want to run the complete driving experience, please use:
+
+```
+roslaunch prometheus_bringup main_driving.launch model_name:=*insert model name*## 
+```
 
