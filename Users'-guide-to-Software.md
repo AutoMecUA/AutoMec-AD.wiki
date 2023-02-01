@@ -127,6 +127,17 @@ Finally, you just need to launch the freenect example to have the topics sent fr
 roslaunch freenect_launch freenect.launch depth_registration:=true
 ```
 
+## Simulation environment
+
+In order to correctly run the simulation environment inside Gazebo, it is needed to write inside your .bashrc/.zshrc the following lines:
+
+```
+export GAZEBO_MODEL_PATH="`rospack find prometheus_gazebo`/models:${GAZEBO_MODEL_PATH}"
+export GAZEBO_MODEL_PATH="`rospack find prometheus_gazebo`/models/VerticalSignals/circular_signals:${GAZEBO_MODEL_PATH}"
+export GAZEBO_MODEL_PATH="`rospack find prometheus_gazebo`/models/VerticalSignals/quadrangular_signals:${GAZEBO_MODEL_PATH}"
+export GAZEBO_MODEL_PATH="`rospack find prometheus_gazebo`/models/VerticalSignals/triangular_signals:${GAZEBO_MODEL_PATH}"
+```
+
 # AutoMec's Code
 Nextly, instructions to run our code will be presented.
 
