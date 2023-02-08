@@ -223,7 +223,7 @@ PATH = "../data/gazebo-14-11-22h28m35s/"
 To run the model, please use:
 
 ```
-roslaunch prometheus_driving ml_driving.launch model:=*insert model name*
+roslaunch prometheus_driving ml_driving.launch model_name:=*insert model name*
 ```
 
 ## Signal recognition
