@@ -57,7 +57,7 @@ And please clone [this repository](https://github.com/CIR-KIT/steer_drive_ros) t
 
 ```
 cd ~/catkin_ws/src
-git clone https://github.com/CIR-KIT/steer_drive_ros.git
+git clone https://github.com/manuelgitgomes/steer_drive_ros.git
 cd steer_drive_ros
 git switch melodic-devel
 ```
