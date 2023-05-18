@@ -184,7 +184,7 @@ roslaunch prometheus_bringup bringup.launch sim:=*add environment used* linear_v
 
 All these parameters are interchangeable and can be used simultaneously.
 
-## CNN
+## Driving Deep Learning
 
 Our approaches uses a Convolutional Neural Network (CNN) to control the car. The CNN needs two steps before running a model:
 * Dataset Writing
@@ -208,16 +208,24 @@ To quit without saving, press "q".
 
 ### Model Training
 
-To train the model, run the script `ml_training.ipynb`, from package `prometheus_driving`.
-
-This script is can only be used inside an IDE, such as VSCode.
-
-Select the respective dataset in the second block, in the variable:
+The networks are trained using the dataset written in the previous step. To train the model, please run:
 
 ```
-# path to the folder, or to the new folder to be created 
-PATH = "../data/gazebo-14-11-22h28m35s/"
+rosrun prometheus_driving model_train.py -d *dataset name* -fn *model name* -m '*Network architecture*' -n_epochs 30 -batch_size 150 -loss_f 'MSELoss()' -nw 4 -lr 0.001 -lr_step_size 10 -c 0 
 ```
+
+To start the training it's necessary to specify the dataset name, the model name, the network architecture. The hyperparameters can be tweaked to your liking. In case you want to change the GPU used, please change the flag -c being 0 the default. If the -c flag is not used, the training will be done in the CPU.
+
+Currently, the following network architectures are available:
+* Nvidia_model()
+* Rota_model()
+* LSTM() (LSTM with the Nvidia model)
+* MyViT() (Vision Transformer)
+
+Other architectures are available, but the results are not as good as the ones presented above.
+
+If you want to visualize the training loss and the accuracy, please add the flag -v.
+
 
 ### Running the model
 To run the model, please use:
@@ -251,4 +259,42 @@ If you want to run the complete driving experience, please use:
 ```
 roslaunch prometheus_bringup main_driving.launch model_name:=*insert model name* 
 ```
+
+## Semantic Segmentation
+
+To run the semantic segmentation two steps are needed:
+* Dataset Writing/Labeling
+* Model Training
+
+### Dataset Writing/Labeling
+In order to obtain the dataset please follow the instructions above in the Dataset Writing section. Afterwards it's necessary to label the dataset. To do so RoboFlow can be used. The dataset can be uploaded to RoboFlow and the labels can be done there. After the labeling is done, the dataset can be downloaded and used to train the model.
+
+Currently the following classes are available:
+* driveable (right lane)
+* driveable_alt (left lane)
+* parking 
+* crosswalk 
+
+### Model Training
+In order to train the model, please run:
+
+```
+rosrun prometheus_semantic_segmentation model_train_semantic.py -d *dataset name* -fn *model name* -n_epochs 100 -batch_size 50 -m '*Network architecture*' -loss_f 'CrossEntropyLoss()' -nw 4 -lr 0.001 -lr_step_size 50 -c 0 
+```
+
+To start the training it's necessary to specify the dataset name, the model name, the network architecture. The hyperparameters can be tweaked to your liking. In case you want to change the GPU used, please change the flag -c being 0 the default. If the -c flag is not used, the training will be done in the CPU.
+
+Currently, the following network architectures are available:
+* SegNetV2()
+* UNet()
+* DeepLabV3()
+
+### Running the model
+To run the model, please use:
+
+```
+roslaunch prometheus_semantic_segmentation semantic_segmentation.launch model_name:=*insert model name*
+```  
+
+
 
