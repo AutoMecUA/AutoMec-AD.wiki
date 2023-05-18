@@ -138,6 +138,10 @@ export GAZEBO_MODEL_PATH="`rospack find prometheus_gazebo`/models/VerticalSignal
 export GAZEBO_MODEL_PATH="`rospack find prometheus_gazebo`/models/VerticalSignals/triangular_signals:${GAZEBO_MODEL_PATH}"
 ```
 
+## Pytorch
+
+Our code is dependent of Pytorch to drive the car and to perform semantic segmentation. Please install it using [this tutorial](https://pytorch.org/get-started/locally/). Please install the CUDA version if you have a GPU.
+
 # AutoMec's Code
 Nextly, instructions to run our code will be presented.
 
