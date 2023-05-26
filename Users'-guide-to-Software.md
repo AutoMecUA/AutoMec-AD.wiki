@@ -69,6 +69,12 @@ To save the dataset, press "s" on the window. After pressing "s", a comment prom
 
 To quit without saving, press "q".
 
+After saving the model it's necessary to process the dataset and calculate the normalization std and mean parameters. To do so, please run:
+
+```
+rosrun prometheus_driving create_statistics.py -d *dataset name*
+```
+
 [comment]: <> (TODO: add image of window)
 
 ### Model Training
@@ -76,7 +82,7 @@ To quit without saving, press "q".
 The networks are trained using the dataset written in the previous step. To train the model, please run:
 
 ```
-rosrun prometheus_driving model_train.py -d *dataset name* -fn *model name* -m '*Network architecture*' -n_epochs 30 -batch_size 150 -loss_f 'MSELoss()' -nw 4 -lr 0.001 -lr_step_size 10 -c 0 
+rosrun prometheus_driving model_train.py -d *dataset name* -fn *model name* -m '*Network architecture*' -n_epochs 30 -batch_size 150 -cs 300 -loss_f 'MSELoss()' -nw 4 -lr 0.001 -lr_step_size 10 -c 0 
 ```
 
 To start the training it's necessary to specify the dataset name, the model name, the network architecture. The hyperparameters can be tweaked to your liking. In case you want to change the GPU used, please change the flag -c being 0 the default. If the -c flag is not used, the training will be done in the CPU.
