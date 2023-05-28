@@ -1,10 +1,13 @@
+# AutoMec's Code
+Instructions to run our code will be presented.
+
 # Table of Contents
-2. [AutoMec's Code](#automecs-code)
+1. [Launch Car](#bringup)
+2. [Deep Learning Driving](#deep-learning-driving)
+3. [Signal recognition](#signal-recognition)
+4. [Semantic Segmentation](#semantic-segmentation)
 
 ***
-
-# AutoMec's Code
-Nextly, instructions to run our code will be presented.
 
 ## Bringup
 This section will focus on how to bringup an environment for both simulation and real situations.
@@ -49,7 +52,7 @@ roslaunch prometheus_bringup bringup.launch sim:=*add environment used* linear_v
 
 All these parameters are interchangeable and can be used simultaneously.
 
-## Driving Deep Learning
+## Deep Learning Driving
 
 Our approaches uses a Convolutional Neural Network (CNN) to control the car. The CNN needs two steps before running a model:
 * Dataset Writing

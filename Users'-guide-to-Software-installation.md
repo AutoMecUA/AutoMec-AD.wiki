@@ -1,9 +1,14 @@
+# Software Requirements
+
 # Table of Contents
-1. [Software Requirements](#software-requirements)
+1. [Operating System](#operating-system)
+2. [ROS](#ros)
+3. [ROS Packages](#other-ros-packages)
+4. [Simulation Environment](#simulation-environment)
+5. [Pytorch](#pytorch)
+6. [Xbox Controller](#xbox-controller)
 
 ***
- 
-# Software Requirements
 
 ## Operating System
 
