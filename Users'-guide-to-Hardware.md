@@ -3,6 +3,7 @@
 2. [Accessing EDUROAM](#accessing-eduroam)
 3. [Manual Control](#manual-control)
 4. [Car Batteries](#car-batteries)
+5. [Electrical Schematic](#electrical-schematic)
 
 ***
  
@@ -107,6 +108,8 @@ A few simple steps in order to correctly charge the battery:
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/battery_2s.jpg" alt="Battery 2s" width="250"/>
 
 # Electrical Schematic
+
+All the electrical components in the car are wired according to the following schematic:
 
 <img src="https://github.com/AutoMecUA/AutoMec-AD/blob/improvements-to-cnn/images/Schematic.png" alt="Schematic" width="100%"/>
 
