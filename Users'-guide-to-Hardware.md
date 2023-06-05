@@ -108,7 +108,7 @@ A few simple steps in order to correctly charge the battery:
 
 # Electrical Schematic
 
-<img src="https://github.com/AutoMecUA/AutoMec-AD/blob/418ef0d3b04a0e2a0c2c7a68faf91c2d8b47f386/images/Schematic.pdf" alt="Schematic" width="250"/>
+<img src="https://github.com/AutoMecUA/AutoMec-AD/blob/improvements-to-cnn/images/Schematic.png" alt="Schematic" width="250"/>
 
 
 
