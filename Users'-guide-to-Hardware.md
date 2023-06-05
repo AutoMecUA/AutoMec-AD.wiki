@@ -85,6 +85,8 @@ To control the car using a video-game controller, please install the `joy` ROS p
 
 ``` sudo apt-get install ros-noetic-joy ```
 
+A more detailed description with the required drivers is available in the Guide to Software installation.
+
 # Car Batteries
 
 Currently, Automec has the Absima GreenHorn 5000mAh 2S LiPo batteries and a Charger APC-1. This means that the batteries can hold a maximum of 8,4V and a recomended minimum of 7,4V. It should be charged on the Balance-Charge mode, and, as it is usual in LiPo batteries, it can charge at 1C, that is, in our case, 5A. The charger stops automatically as it reaches 8,4V. As it charges, it should be placed inside the fire-resistant container used for its storage. If you desire to read more into LiPo batteries, Roger's Hobby Center has a very interesting guide in [here](https://rogershobbycenter.com/lipoguide/).
