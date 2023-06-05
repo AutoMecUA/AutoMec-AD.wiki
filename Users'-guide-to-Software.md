@@ -85,7 +85,7 @@ rosrun prometheus_driving create_statistics.py -d *dataset name*
 The networks are trained using the dataset written in the previous step. To train the model, please run:
 
 ```
-rosrun prometheus_driving model_train.py -d *dataset name* -fn *model name* -m '*Network architecture*' -n_epochs 30 -batch_size 150 -cs 300 -loss_f 'MSELoss()' -nw 4 -lr 0.001 -lr_step_size 10 -c 0 
+rosrun prometheus_driving model_train.py -d *dataset name* -fn *model name* -m '*Network architecture*' -cs 300 -n_epochs 30 -batch_size 150 -cs 300 -loss_f 'MSELoss()' -nw 4 -lr 0.001 -lr_step_size 10 -c 0 
 ```
 
 To start the training it's necessary to specify the dataset name, the model name, the network architecture. The hyperparameters can be tweaked to your liking. In case you want to change the GPU used, please change the flag -c being 0 the default. If the -c flag is not used, the training will be done in the CPU.
@@ -93,7 +93,7 @@ To start the training it's necessary to specify the dataset name, the model name
 Currently, the following network architectures are available:
 * Nvidia_model()
 * Rota_model()
-* LSTM() (LSTM with the Nvidia model)
+* LSTM() (LSTM with the Nvidia model) (recommended)
 * MyViT() (Vision Transformer)
 
 Other architectures are available, but the results are not as good as the ones presented above.
@@ -153,13 +153,13 @@ Currently the following classes are available:
 In order to train the model, please run:
 
 ```
-rosrun prometheus_semantic_segmentation model_train_semantic.py -d *dataset name* -fn *model name* -n_epochs 100 -batch_size 50 -m '*Network architecture*' -loss_f 'CrossEntropyLoss()' -nw 4 -lr 0.001 -lr_step_size 50 -c 0 
+rosrun prometheus_semantic_segmentation model_train_semantic.py -d *dataset name* -fn *model name* -n_epochs 100 -batch_size 50 -m '*Network architecture*' -cs 112 -loss_f 'CrossEntropyLoss()' -nw 4 -lr 0.001 -lr_step_size 50 -c 0 
 ```
 
 To start the training it's necessary to specify the dataset name, the model name, the network architecture. The hyperparameters can be tweaked to your liking. In case you want to change the GPU used, please change the flag -c being 0 the default. If the -c flag is not used, the training will be done in the CPU.
 
 Currently, the following network architectures are available:
-* SegNetV2()
+* SegNetV2() (recommended)
 * UNet()
 * DeepLabV3()
 
