@@ -58,7 +58,7 @@ Optionally, you can also add some visualization, and control with a game console
 roslaunch prometheus_bringup bringup.launch sim:=*add environment used* visualize:=true controller:=true 
 ```
 
-To change the controller in case more than one is connected you can change the joy number by adding the flag joy_number:
+To change the controller in case more than one is connected you can change the joy number by adding the flag `joy_number`:
 
 ```
 roslaunch prometheus_bringup bringup.launch sim:=*add environment used* controller:=true joy_number:=*add number of controller* 
