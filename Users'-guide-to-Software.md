@@ -36,12 +36,32 @@ To launch the car in a real environment, please use:
 roslaunch prometheus_bringup bringup.launch
 ```
 
+If the computer can't connect to the ESP board in the PCB, due to lack of permission, please use the following commands to give permission to use the USB port:
+
+```
+sudo chmod a+rw /dev/ttyUSB0
+```
+This first command is more an temporary solution, and it's necessary to run it every time the computer is rebooted. To give permanent permission, please use the following commands:
+
+```
+sudo adduser $USER dialout
+sudo reboot
+```
+
+Replace $USER with your username.
+
 
 ### Common commands
 Optionally, you can also add some visualization, and control with a game console controller:
 
 ```
-roslaunch prometheus_bringup bringup.launch sim:=*add environment used* visualize:=true controller:=true
+roslaunch prometheus_bringup bringup.launch sim:=*add environment used* visualize:=true controller:=true 
+```
+
+To change the controller in case more than one is connected you can change the joy number by adding the flag joy_number:
+
+```
+roslaunch prometheus_bringup bringup.launch sim:=*add environment used* controller:=true joy_number:=*add number of controller* 
 ```
 
 You can also change the linear velocity in m/s:

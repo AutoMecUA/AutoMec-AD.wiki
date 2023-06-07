@@ -64,10 +64,16 @@ To set up ROS-Mobile:
 
 <img src="https://github.com/DanielCoelho112/AutoMec-AD/blob/doc/wiki/images/master_config.jpg" alt="ROS Mobile ip configurations" width="250"/>
 
+If it isn't successful you can try port forwarding. For this you need to allow port 11311 through your firewall, to do this run the following command in the terminal:
+
+```sudo ufw allow 11311```
+
  
   3. Set up widgets: 
 
 <img src="https://github.com/AutomecUA/AutoMec-AD/blob/doc/wiki/images/widget_config_dir.jpeg" alt="Widget configuration for steering input" width="250"/>
+
+For controlling the velocity and steer use a joystick with the topic `/cmd_vel` and the type `geometry_msgs/Twist`. The axis `x` controls the velocity and the axis `y` controls the steering.
 
 In the end, the viz should look something like this:
 
