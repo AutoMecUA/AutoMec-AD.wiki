@@ -150,6 +150,16 @@ or
 source ~/.zshrc
 ```
 
+## Other Packages
+
+To install the other packages needed, please run the following command:
+
+```
+roscd prometheus_bringup
+cd ..
+pip install -r requirements.txt
+```
+
 ## Pytorch
 
 Our code is dependent of Pytorch to drive the car and to perform semantic segmentation. Please install it using [this tutorial](https://pytorch.org/get-started/locally/). Please install the CUDA version if you have a GPU that appears in the beginning of the page by choosing the appropriate options to your needs.
