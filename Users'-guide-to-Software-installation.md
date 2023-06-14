@@ -160,6 +160,14 @@ cd ..
 pip install -r requirements.txt
 ```
 
+Some scripts related with neural networks require to select a folder where Datasets, Models and Results are stored. Please define where you want by adding the following line to .bashrc/.zshrc:
+
+```
+export AUTOMEC_DATASETS=${HOME}/Automec
+```
+
+
+
 ## Pytorch
 
 Our code is dependent of Pytorch to drive the car and to perform semantic segmentation. Please install it using [this tutorial](https://pytorch.org/get-started/locally/). Please install the CUDA version if you have a GPU that appears in the beginning of the page by choosing the appropriate options to your needs.
