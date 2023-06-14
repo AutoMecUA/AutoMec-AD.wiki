@@ -27,6 +27,7 @@ To spawn the car in simulation, please use:
 roslaunch prometheus_bringup bringup.launch sim:=true
 ```
 
+In case you want to use the car with a controller please set the flag `controller` to true:
 
 ### Real
 
